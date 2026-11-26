@@ -1,0 +1,139 @@
+{
+  "total": 19,
+  "jobPostings": [
+    {
+      "title": "Social Marketing Specialist",
+      "externalPath": "/job/Busch-Gardens-Tampa/Social-Marketing-Specialist_JR135637",
+      "locationsText": "Busch Gardens Tampa",
+      "postedOn": "Posted 25 Days Ago",
+      "bulletFields": [
+        "JR135637"
+      ]
+    },
+    {
+      "title": "Marketing Coordinator - Guest Ambassador",
+      "externalPath": "/job/Busch-Gardens-Tampa/Marketing-Coordinator---Guest-Ambassador_JR136103",
+      "locationsText": "Busch Gardens Tampa",
+      "postedOn": "Posted 2 Days Ago",
+      "bulletFields": [
+        "JR136103"
+      ]
+    },
+    {
+      "title": "Director, Communications",
+      "externalPath": "/job/Busch-Gardens-Tampa/Director--Communications_JR133898",
+      "locationsText": "Busch Gardens Tampa",
+      "postedOn": "Posted 30+ Days Ago",
+      "bulletFields": [
+        "JR133898"
+      ]
+    }
+  ],
+  "facets": [
+    {
+      "facetParameter": "jobFamilyGroup",
+      "descriptor": "Job Category",
+      "values": [
+        {
+          "descriptor": "Marketing",
+          "id": "862f1dc2c8d31001c8cdb4ecb0a80000",
+          "count": 7
+        },
+        {
+          "descriptor": "Admissions & In-Park Revenue",
+          "id": "862f1dc2c8d31001c8cdabd259450000",
+          "count": 4
+        },
+        {
+          "descriptor": "Zoological Operations",
+          "id": "862f1dc2c8d31001c8cdbe0254e50000",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "facetParameter": "workerSubType",
+      "descriptor": "Job Type",
+      "values": [
+        {
+          "descriptor": "Regular",
+          "id": "862f1dc2c8d31001c80a51915b0e0001",
+          "count": 18
+        },
+        {
+          "descriptor": "Seasonal (Fixed Term) (Seasonal)",
+          "id": "862f1dc2c8d31001c80a51915b0e0000",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "facetParameter": "timeType",
+      "descriptor": "Time Type",
+      "values": [
+        {
+          "descriptor": "Full time",
+          "id": "21cf1a5c7b78100a88fbafffdaca0003",
+          "count": 14
+        },
+        {
+          "descriptor": "Part time",
+          "id": "21cf1a5c7b78100a88fbafffdaca0002",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "facetParameter": "locationMainGroup",
+      "values": [
+        {
+          "facetParameter": "locations",
+          "descriptor": "Locations",
+          "values": [
+            {
+              "descriptor": "Aquatica San Antonio",
+              "id": "2324266930e31001c8955d16f5c60000",
+              "count": 1
+            },
+            {
+              "descriptor": "Busch Gardens Tampa",
+              "id": "2324266930e31001c8955b403f2c0000",
+              "count": 4
+            },
+            {
+              "descriptor": "Busch Gardens Williamsburg",
+              "id": "2324266930e31001c895570383370000",
+              "count": 6
+            },
+            {
+              "descriptor": "SeaWorld Parks & Entertainment Corporate - Orlando, FL",
+              "id": "2324266930e31001c89552cd231b0000",
+              "count": 6
+            },
+            {
+              "descriptor": "SeaWorld San Antonio",
+              "id": "2324266930e31001c8954afa743d0000",
+              "count": 1
+            },
+            {
+              "descriptor": "SeaWorld San Diego",
+              "id": "2324266930e31001c8955ee3fc3e0000",
+              "count": 1
+            },
+            {
+              "descriptor": "Sesame Place Philadelphia",
+              "id": "2324266930e31001c8954e96f6d60000",
+              "count": 1
+            },
+            {
+              "descriptor": "Water Country USA Williamsburg",
+              "id": "2324266930e31001c8954890f4490000",
+              "count": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "userAuthenticated": false
+}

@@ -1,0 +1,9 @@
+{
+  "name": "job-machine-tailor",
+  "private": true,
+  "description": "Word backup for tailored resumes (docx.mjs). PDFs come from build.py and Chrome.",
+  "type": "module",
+  "dependencies": {
+    "docx": "9.9.0"
+  }
+}

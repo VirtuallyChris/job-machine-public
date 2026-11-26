@@ -1,0 +1,208 @@
+{
+  "jobs": [
+    {
+      "id": "c26239d6-6233-4575-a2ed-8890838a1fdd",
+      "title": "Senior Creative Producer",
+      "department": "Communications",
+      "team": "Communications",
+      "employmentType": "FullTime",
+      "location": "Torrance, CA",
+      "shouldDisplayCompensationOnJobPostings": true,
+      "secondaryLocations": [],
+      "publishedAt": "2026-09-29T20:51:08.098+00:00",
+      "isListed": true,
+      "isRemote": null,
+      "workplaceType": null,
+      "address": {
+        "postalAddress": {
+          "addressRegion": "California",
+          "addressCountry": "USA",
+          "addressLocality": "Los Angeles, CA"
+        }
+      },
+      "jobUrl": "https://jobs.ashbyhq.com/northwoodspace/c26239d6-6233-4575-a2ed-8890838a1fdd",
+      "applyUrl": "https://jobs.ashbyhq.com/northwoodspace/c26239d6-6233-4575-a2ed-8890838a1fdd/application",
+      "descriptionHtml": "<p style=\"min-height:1.5em\"><strong>About Northwood:</strong></p><p style=\"min-height:1.5em\">Northwood is a modern space infrastructure company bringing the benefits of space to the masses through advanced communications technology. We are building a global network of phased array ground stations that enable real-time, reliable communication for satellite missions such as national security, global connectivity, and disaster response. With a vertically integrated approach, Northwood designs, builds, and rapidly deploys scalable systems that power the next generation of space missions. If you like solving complex challenges and seeing your work deployed around the world with real impact, Northwood is the place to do it.</p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>Role:</strong></p><p style=\"min-height:1.5em\">The Marcom Design Team owns, develops, and stewards Northwood's marketing and communications across brand identity, go-to-market campaigns, digital, .com, and product initiatives.</p><p style=\"min-height:1.5em\">The team is looking for a Senior Creative Producer to lead the production of that work from brief to final delivery. This role owns scope, schedule, budget, and resourcing across campaigns, video and motion, photography, digital, .com, social, print, merchandise, and events, and is the connective tissue between creative, marketing, communications, product, and external partners. The producer protects the creative vision through every stage …[TRUNCATED]",
+      "descriptionPlain": "About Northwood:\n\nNorthwood is a modern space infrastructure company bringing the benefits of space to the masses through advanced communications technology. We are building a global network of phased array ground stations that enable real-time, reliable communication for satellite missions such as national security, global connectivity, and disaster response. With a vertically integrated approach, Northwood designs, builds, and rapidly deploys scalable systems that power the next generation of space missions. If you like solving complex challenges and seeing your work deployed around the world with real impact, Northwood is the place to do it.\n\n\n\nRole:\n\nThe Marcom Design Team owns, develops, and stewards Northwood's marketing and communications across brand identity, go-to-market campaigns, digital, .com, and product initiatives.\n\nThe team is looking for a Senior Creative Producer to lead the production of that work from brief to final delivery. This role owns scope, schedule, budget, and resourcing across campaigns, video and motion, photography, digital, .com, social, print, merchandise, and events, and is the connective tissue between creative, marketing, communications, product, and external partners. The producer protects the creative vision through every stage of production and ensures work ships on time, on budget, and at the highest level of craft.\n\nThe ideal candidate is calm under pressure, obsessive about the details, and able to turn complexity and ambiguity into…[TRUNCATED]",
+      "compensation": {
+        "compensationTierSummary": "$128K – $160K • Offers Equity",
+        "scrapeableCompensationSalarySummary": "$128K - $160K",
+        "compensationTiers": [
+          {
+            "id": "3858d48b-b49f-4824-9665-681485d87728",
+            "tierSummary": "$128K – $160K • Offers Equity",
+            "title": null,
+            "additionalInformation": null,
+            "components": [
+              {
+                "id": "a5d18a46-eb92-4b88-bb3e-47d7622f52c1",
+                "summary": "$128K – $160K",
+                "compensationType": "Salary",
+                "interval": "1 YEAR",
+                "currencyCode": "USD",
+                "minValue": 128000,
+                "maxValue": 160000
+              },
+              {
+                "id": "7b27b8cd-83d1-4ea2-b818-d7806cceee6c",
+                "summary": "Offers Equity",
+                "compensationType": "EquityPercentage",
+                "interval": "NONE",
+                "currencyCode": null,
+                "minValue": null,
+                "maxValue": null
+              }
+            ]
+          }
+        ],
+        "summaryComponents": [
+          {
+            "compensationType": "Salary",
+            "interval": "1 YEAR",
+            "currencyCode": "USD",
+            "minValue": 128000,
+            "maxValue": 160000
+          },
+          {
+            "compensationType": "EquityPercentage",
+            "interval": "NONE",
+            "currencyCode": null,
+            "minValue": null,
+            "maxValue": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "8ee46696-7cb9-4c3c-a189-07824509d851",
+      "title": "Senior Network Engineer",
+      "department": "Information Technology",
+      "team": "Information Technology",
+      "employmentType": "FullTime",
+      "location": "Torrance, CA",
+      "shouldDisplayCompensationOnJobPostings": true,
+      "secondaryLocations": [],
+      "publishedAt": "2026-09-10T01:29:10.356+00:00",
+      "isListed": true,
+      "isRemote": null,
+      "workplaceType": null,
+      "address": {
+        "postalAddress": {
+          "addressRegion": "California",
+          "addressCountry": "USA",
+          "addressLocality": "Los Angeles, CA"
+        }
+      },
+      "jobUrl": "https://jobs.ashbyhq.com/northwoodspace/8ee46696-7cb9-4c3c-a189-07824509d851",
+      "applyUrl": "https://jobs.ashbyhq.com/northwoodspace/8ee46696-7cb9-4c3c-a189-07824509d851/application",
+      "descriptionHtml": "<p style=\"min-height:1.5em\"><strong>About Northwood:</strong></p><p style=\"min-height:1.5em\">Northwood is a modern space infrastructure company bringing the benefits of space to the masses through advanced communications technology. We are building a global network of phased array ground stations that enable real-time, reliable communication for satellite missions such as national security, global connectivity, and disaster response. With a vertically integrated approach, Northwood designs, builds, and rapidly deploys scalable systems that power the next generation of space missions. If you like solving complex challenges and seeing your work deployed around the world with real impact, Northwood is the place to do it.</p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>Role </strong></p><p style=\"min-height:1.5em\">As Senior Network Engineer (Enterprise), you will design, deploy, and operate the network infrastructure that underpins Northwood's corporate facilities and hybrid cloud environments. This is a senior individual contributor role for an engineer with deep enterprise networking expertise who can build production-grade infrastructure from the ground up and maintain it to the operational standards required of a dual-use space communications company.</p><p style=\"min-height:1.5em\">You will own campus and facility network architecture, drive the implementation of zero-trust network segmentation, and ensure secure, high-availability connectivity across o…[TRUNCATED]",
+      "descriptionPlain": "About Northwood:\n\nNorthwood is a modern space infrastructure company bringing the benefits of space to the masses through advanced communications technology. We are building a global network of phased array ground stations that enable real-time, reliable communication for satellite missions such as national security, global connectivity, and disaster response. With a vertically integrated approach, Northwood designs, builds, and rapidly deploys scalable systems that power the next generation of space missions. If you like solving complex challenges and seeing your work deployed around the world with real impact, Northwood is the place to do it.\n\n\n\nRole \n\nAs Senior Network Engineer (Enterprise), you will design, deploy, and operate the network infrastructure that underpins Northwood's corporate facilities and hybrid cloud environments. This is a senior individual contributor role for an engineer with deep enterprise networking expertise who can build production-grade infrastructure from the ground up and maintain it to the operational standards required of a dual-use space communications company.\n\nYou will own campus and facility network architecture, drive the implementation of zero-trust network segmentation, and ensure secure, high-availability connectivity across on-premises facilities, AWS GovCloud, and Cloudflare's backbone. You will work in close partnership with the security engineering team to ensure network infrastructure meets ITAR, CMMC, and government customer req…[TRUNCATED]",
+      "compensation": {
+        "compensationTierSummary": "$108K – $167K",
+        "scrapeableCompensationSalarySummary": "$108K - $167K",
+        "compensationTiers": [
+          {
+            "id": "f23c55e1-009c-4323-8383-bcb897b4efe2",
+            "tierSummary": "$108K – $167K",
+            "title": null,
+            "additionalInformation": null,
+            "components": [
+              {
+                "id": "a4172dbe-c117-4169-8478-819264fbabf9",
+                "summary": "$108K – $167K",
+                "compensationType": "Salary",
+                "interval": "1 YEAR",
+                "currencyCode": "USD",
+                "minValue": 108000,
+                "maxValue": 167000
+              }
+            ]
+          }
+        ],
+        "summaryComponents": [
+          {
+            "compensationType": "Salary",
+            "interval": "1 YEAR",
+            "currencyCode": "USD",
+            "minValue": 108000,
+            "maxValue": 167000
+          }
+        ]
+      }
+    },
+    {
+      "id": "b960b661-e1cc-40d0-bde3-290cd1b58ede",
+      "title": "Software Engineer – General (new grad / early career)",
+      "department": "Engineering",
+      "team": "Software",
+      "employmentType": "FullTime",
+      "location": "Torrance, CA",
+      "shouldDisplayCompensationOnJobPostings": true,
+      "secondaryLocations": [],
+      "publishedAt": "2026-07-13T18:12:21.669+00:00",
+      "isListed": true,
+      "isRemote": null,
+      "workplaceType": null,
+      "address": {
+        "postalAddress": {
+          "addressRegion": "California",
+          "addressCountry": "USA",
+          "addressLocality": "Los Angeles, CA"
+        }
+      },
+      "jobUrl": "https://jobs.ashbyhq.com/northwoodspace/b960b661-e1cc-40d0-bde3-290cd1b58ede",
+      "applyUrl": "https://jobs.ashbyhq.com/northwoodspace/b960b661-e1cc-40d0-bde3-290cd1b58ede/application",
+      "descriptionHtml": "<p style=\"min-height:1.5em\"><strong>About Northwood:</strong></p><p style=\"min-height:1.5em\">Northwood is a modern space infrastructure company bringing the benefits of space to the masses through advanced communications technology. We are building a global network of phased array ground stations that enable real-time, reliable communication for satellite missions such as national security, global connectivity, and disaster response. With a vertically integrated approach, Northwood designs, builds, and rapidly deploys scalable systems that power the next generation of space missions. If you like solving complex challenges and seeing your work deployed around the world with real impact, Northwood is the place to do it.</p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>Job Level:</strong> </p><p style=\"min-height:1.5em\">The level of this position will be determined based on the qualifications and experience of the successful candidate. We are open to considering candidates of varying experience levels, from mid-career to principal engineers.</p><p style=\"min-height:1.5em\"><br /><strong>Role:</strong></p><p style=\"min-height:1.5em\">As a Software Engineer at Northwood, you will be pivotal in designing, implementing, and optimizing the global service that delivers connectivity to our customers. You will have ownership over key areas - ranging from control of our antenna systems to the customer APIs that enable booking time on our network. An ideal candidate is…[TRUNCATED]",
+      "descriptionPlain": "About Northwood:\n\nNorthwood is a modern space infrastructure company bringing the benefits of space to the masses through advanced communications technology. We are building a global network of phased array ground stations that enable real-time, reliable communication for satellite missions such as national security, global connectivity, and disaster response. With a vertically integrated approach, Northwood designs, builds, and rapidly deploys scalable systems that power the next generation of space missions. If you like solving complex challenges and seeing your work deployed around the world with real impact, Northwood is the place to do it.\n\n\n\nJob Level: \n\nThe level of this position will be determined based on the qualifications and experience of the successful candidate. We are open to considering candidates of varying experience levels, from mid-career to principal engineers.\n\n\nRole:\n\nAs a Software Engineer at Northwood, you will be pivotal in designing, implementing, and optimizing the global service that delivers connectivity to our customers. You will have ownership over key areas - ranging from control of our antenna systems to the customer APIs that enable booking time on our network. An ideal candidate is someone who likes to work across areas of responsibility and can dive deep into high priority challenges.\n\nNorthwood is a full-stack company, with software development spanning everything from manufacturing to global data transfer. We seek versatile candidates wh…[TRUNCATED]",
+      "compensation": {
+        "compensationTierSummary": "$120K – $140K • Offers Equity",
+        "scrapeableCompensationSalarySummary": "$120K - $140K",
+        "compensationTiers": [
+          {
+            "id": "473c8ad0-d157-415a-aa7a-805c16688f34",
+            "tierSummary": "$120K – $140K • Offers Equity",
+            "title": null,
+            "additionalInformation": null,
+            "components": [
+              {
+                "id": "b78fe870-2749-4583-a300-bc86e3010cb1",
+                "summary": "$120K – $140K",
+                "compensationType": "Salary",
+                "interval": "1 YEAR",
+                "currencyCode": "USD",
+                "minValue": 120000,
+                "maxValue": 140000
+              },
+              {
+                "id": "c4702e06-8c34-4195-a580-66fb0fa11acf",
+                "summary": "Offers Equity",
+                "compensationType": "EquityPercentage",
+                "interval": "NONE",
+                "currencyCode": null,
+                "minValue": null,
+                "maxValue": null
+              }
+            ]
+          }
+        ],
+        "summaryComponents": [
+          {
+            "compensationType": "Salary",
+            "interval": "1 YEAR",
+            "currencyCode": "USD",
+            "minValue": 120000,
+            "maxValue": 140000
+          },
+          {
+            "compensationType": "EquityPercentage",
+            "interval": "NONE",
+            "currencyCode": null,
+            "minValue": null,
+            "maxValue": null
+          }
+        ]
+      }
+    }
+  ],
+  "apiVersion": "1"
+}

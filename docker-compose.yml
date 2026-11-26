@@ -1,0 +1,48 @@
+services:
+  job-machine:
+    # Builds from this folder. To use the image GitHub Actions publishes
+    # instead, replace "build: ." with: image: ghcr.io/<your-github-user>/<your-repo>:latest
+    build: .
+    container_name: job-machine
+    # Not root: a user that owns ./job-data, so the app can write it.
+    # Find yours with `id -u` and `id -g`.
+    user: "1000:1000"
+    init: true
+    ports:
+      # Bind to this machine's LAN address (e.g. "192.168.1.20:8790:8790") so
+      # phones at home can reach it. For use away from home, put a reverse
+      # proxy with HTTPS in front of it and set a password in Settings. Never
+      # port-forward 8790 directly.
+      - "127.0.0.1:8790:8790"
+    volumes:
+      # The app's data: settings.json, jobs.db, app.log, and applications/
+      # (one folder per job with its tailored resume and cover letter).
+      - ./job-data:/data
+      # Your profile: person.json, the accomplishments bank, application
+      # answers and portfolio. Personal, so not in git or the image; read
+      # live, so edits need no rebuild.
+      - ./profile:/app/profile:ro
+    environment:
+      - DATA_DIR=/data
+      - PORT=8790
+      # Your time zone, so the daily scan runs at your morning.
+      - TZ=America/Los_Angeles
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8790/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      start_period: 1m
+      retries: 3
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

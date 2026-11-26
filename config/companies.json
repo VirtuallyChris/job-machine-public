@@ -1,0 +1,172 @@
+[
+  {
+    "name": "OpenAI",
+    "region": "remote-first",
+    "ats": "ashby",
+    "slug": "openai",
+    "careersUrl": "https://openai.com/careers",
+    "verified": true,
+    "jobCount": 811
+  },
+  {
+    "name": "Anthropic",
+    "region": "remote-first",
+    "ats": "greenhouse",
+    "slug": "anthropic",
+    "careersUrl": "https://www.anthropic.com/careers",
+    "verified": true,
+    "jobCount": 645
+  },
+  {
+    "name": "ElevenLabs",
+    "region": "remote-first",
+    "ats": "ashby",
+    "slug": "elevenlabs",
+    "careersUrl": "https://elevenlabs.io/careers",
+    "verified": true,
+    "jobCount": 125
+  },
+  {
+    "name": "Perplexity",
+    "region": "remote-first",
+    "ats": "ashby",
+    "slug": "perplexity",
+    "careersUrl": "https://www.perplexity.ai/hub/careers",
+    "verified": true,
+    "jobCount": 132
+  },
+  {
+    "name": "Cohere",
+    "region": "remote-first",
+    "ats": "ashby",
+    "slug": "cohere",
+    "careersUrl": "https://cohere.com/careers",
+    "verified": true,
+    "jobCount": 119
+  },
+  {
+    "name": "Suno",
+    "region": "remote-first",
+    "ats": "ashby",
+    "slug": "suno",
+    "careersUrl": "https://suno.com/careers",
+    "verified": true,
+    "jobCount": 73
+  },
+  {
+    "name": "Glean",
+    "region": "remote-first",
+    "ats": "greenhouse",
+    "slug": "gleanwork",
+    "careersUrl": "https://www.glean.com/careers",
+    "verified": true,
+    "jobCount": 131
+  },
+  {
+    "name": "Descript",
+    "region": "remote-first",
+    "ats": "greenhouse",
+    "slug": "descript",
+    "careersUrl": "https://www.descript.com/careers",
+    "verified": true,
+    "jobCount": 11
+  },
+  {
+    "name": "Runway",
+    "region": "remote-first",
+    "ats": "ashby",
+    "slug": "runway-ml",
+    "careersUrl": "https://runway.com/careers",
+    "verified": true,
+    "jobCount": 49,
+    "startup": true
+  },
+  {
+    "name": "Kit (ConvertKit)",
+    "region": "remote-first",
+    "ats": "ashby",
+    "slug": "kit",
+    "careersUrl": "https://kit.com/careers",
+    "verified": true,
+    "jobCount": 9,
+    "startup": true
+  },
+  {
+    "name": "Later",
+    "region": "remote-first",
+    "ats": "greenhouse",
+    "slug": "later",
+    "careersUrl": "https://later.com/careers/",
+    "verified": true,
+    "jobCount": 43,
+    "startup": true
+  },
+  {
+    "name": "Tailscale",
+    "region": "remote-first",
+    "ats": "greenhouse",
+    "slug": "tailscale",
+    "careersUrl": "https://tailscale.com/careers",
+    "verified": true,
+    "jobCount": 62,
+    "startup": true
+  },
+  {
+    "name": "Linear",
+    "region": "remote-first",
+    "ats": "ashby",
+    "slug": "Linear",
+    "careersUrl": "https://linear.app/careers",
+    "verified": true,
+    "jobCount": 29,
+    "startup": true
+  },
+  {
+    "name": "Zapier",
+    "region": "remote-first",
+    "ats": "ashby",
+    "slug": "zapier",
+    "careersUrl": "https://zapier.com/jobs",
+    "verified": true,
+    "jobCount": 11,
+    "startup": true
+  },
+  {
+    "name": "Webflow",
+    "region": "remote-first",
+    "ats": "ashby",
+    "slug": "webflow",
+    "careersUrl": "https://webflow.com/company/careers",
+    "verified": true,
+    "jobCount": 20,
+    "startup": true
+  },
+  {
+    "name": "Discord",
+    "region": "remote-first",
+    "ats": "greenhouse",
+    "slug": "discord",
+    "careersUrl": "https://discord.com/careers",
+    "verified": true,
+    "jobCount": 47,
+    "startup": true
+  },
+  {
+    "name": "Figma",
+    "region": "remote-first",
+    "ats": "greenhouse",
+    "slug": "figma",
+    "careersUrl": "https://www.figma.com/careers/",
+    "verified": true,
+    "jobCount": 146
+  },
+  {
+    "name": "Notion",
+    "region": "remote-first",
+    "ats": "ashby",
+    "slug": "notion",
+    "careersUrl": "https://www.notion.com/careers",
+    "verified": true,
+    "jobCount": 169
+  }
+]

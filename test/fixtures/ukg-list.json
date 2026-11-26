@@ -1,0 +1,147 @@
+{
+  "opportunities": [
+    {
+      "Id": "9b60f84b-6ded-4986-900e-0963ae187f7c",
+      "Featured": false,
+      "Title": "Sr Manager, Premium Sales",
+      "RequisitionNumber": "SRMAN002153",
+      "FullTime": true,
+      "JobCategoryName": "Sales",
+      "Locations": [
+        {
+          "Id": "f565c828-c1fc-56fd-93aa-fbbfdc447173",
+          "LocalizedName": null,
+          "LocalizedLocationId": null,
+          "LocalizedDescription": "Arena",
+          "Address": {
+            "Line1": "601 Biscayne Blvd",
+            "Line2": null,
+            "City": "Miami",
+            "PostalCode": "33132",
+            "State": {
+              "Code": "FL",
+              "Name": "Florida"
+            },
+            "Country": {
+              "Code": "USA",
+              "Name": "United States"
+            }
+          },
+          "DisplayName": false,
+          "DisplayLocationId": false,
+          "DisplayAddress": true,
+          "DisplayStreetAddress": false,
+          "DisplayDescription": true,
+          "SourceOfTruth": 1,
+          "Coordinates": {
+            "Latitude": 25.780719571193842,
+            "Longitude": -80.18909190162773
+          }
+        }
+      ],
+      "PostedDate": "2026-10-14T22:41:35.92Z",
+      "BriefDescription": "The Miami Heat Limited Partnership (d/b/a Miami Heat) Premium Sales department is hiring a Senior Manager, Premium Sales to analyze the sales of our premium seating inventory and develop strategies and sales plans to maximize revenue through multi-year, contractual Suite leases, Loge Boxes, Lounge Seats, and other premium hospitality inventory at Kaseya Center.",
+      "MatchScore": 1.0,
+      "MatchedLocations": [],
+      "Distance": null,
+      "JobLocationType": 1,
+      "OpportunityType": 0
+    },
+    {
+      "Id": "1abbcf74-61d2-41be-8aaa-b5854684da0b",
+      "Featured": false,
+      "Title": "Retail Warehouse Associate (Seasonal)",
+      "RequisitionNumber": "RETAI002056",
+      "FullTime": false,
+      "JobCategoryName": "Retail",
+      "Locations": [
+        {
+          "Id": "71ffbc50-87c5-5c62-b7b5-5ebf08c8deb5",
+          "LocalizedName": null,
+          "LocalizedLocationId": null,
+          "LocalizedDescription": "Doral Warehouse",
+          "Address": {
+            "Line1": "1665 NW 102nd Ave",
+            "Line2": "Suite #105",
+            "City": "Doral",
+            "PostalCode": "33172",
+            "State": {
+              "Code": "FL",
+              "Name": "Florida"
+            },
+            "Country": {
+              "Code": "USA",
+              "Name": "United States"
+            }
+          },
+          "DisplayName": false,
+          "DisplayLocationId": false,
+          "DisplayAddress": true,
+          "DisplayStreetAddress": false,
+          "DisplayDescription": false,
+          "SourceOfTruth": 1,
+          "Coordinates": {
+            "Latitude": 25.789961088070623,
+            "Longitude": -80.36068061055484
+          }
+        }
+      ],
+      "PostedDate": "2026-09-22T18:17:20.358Z",
+      "BriefDescription": "The Miami HEAT is hiring for a part-time Retail Warehouse Associate! This role would be responsible for receiving and processing all shipments as well as properly pricing and tagging all merchandise.",
+      "MatchScore": 1.0,
+      "MatchedLocations": [],
+      "Distance": null,
+      "JobLocationType": 1,
+      "OpportunityType": 0
+    },
+    {
+      "Id": "484466e4-1544-4af1-b9ae-1527ed06e60f",
+      "Featured": false,
+      "Title": "Content Studio Intern (Seasonal)",
+      "RequisitionNumber": "CONTE002113",
+      "FullTime": false,
+      "JobCategoryName": "Internships",
+      "Locations": [
+        {
+          "Id": "f565c828-c1fc-56fd-93aa-fbbfdc447173",
+          "LocalizedName": null,
+          "LocalizedLocationId": null,
+          "LocalizedDescription": "Arena",
+          "Address": {
+            "Line1": "601 Biscayne Blvd",
+            "Line2": null,
+            "City": "Miami",
+            "PostalCode": "33132",
+            "State": {
+              "Code": "FL",
+              "Name": "Florida"
+            },
+            "Country": {
+              "Code": "USA",
+              "Name": "United States"
+            }
+          },
+          "DisplayName": false,
+          "DisplayLocationId": false,
+          "DisplayAddress": true,
+          "DisplayStreetAddress": false,
+          "DisplayDescription": true,
+          "SourceOfTruth": 1,
+          "Coordinates": {
+            "Latitude": 25.780719571193842,
+            "Longitude": -80.18909190162773
+          }
+        }
+      ],
+      "PostedDate": "2026-09-01T16:54:18.834Z",
+      "BriefDescription": "The Miami HEAT Content team is looking for creative, driven, and energetic Content Studio Intern to join us for the 2026–2027 NBA season, starting mid-September through the end of the season in June. This paid, in-person internship is designed for college juniors and seniors who are passionate about sports, storytelling, content creation, production, and want to get real hands-on experience inside a professional sports organization.",
+      "MatchScore": 1.0,
+      "MatchedLocations": [],
+      "Distance": null,
+      "JobLocationType": null,
+      "OpportunityType": 0
+    }
+  ],
+  "totalCount": 27,
+  "locations": []
+}

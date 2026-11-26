@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "totalCount": 2
+  },
+  "result": [
+    {
+      "id": "170",
+      "jobOpeningName": "Laboratory Lead: Propellant Chemistry",
+      "departmentId": "18845",
+      "departmentLabel": "Operations",
+      "employmentStatusLabel": "Full-Time",
+      "employmentType": null,
+      "location": {
+        "city": "Cocoa",
+        "state": "Florida"
+      },
+      "atsLocation": {
+        "country": null,
+        "state": null,
+        "province": null,
+        "city": null
+      },
+      "isRemote": null,
+      "locationType": "0"
+    },
+    {
+      "id": "171",
+      "jobOpeningName": "IT Support Specialist",
+      "departmentId": "18842",
+      "departmentLabel": "IT",
+      "employmentStatusLabel": "Part-Time",
+      "employmentType": null,
+      "location": {
+        "city": "Cocoa",
+        "state": "Florida"
+      },
+      "atsLocation": {
+        "country": null,
+        "state": null,
+        "province": null,
+        "city": null
+      },
+      "isRemote": null,
+      "locationType": "0"
+    }
+  ]
+}

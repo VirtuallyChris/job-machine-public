@@ -1,0 +1,327 @@
+{
+  "items": [
+    {
+      "SearchId": 1,
+      "Keyword": "marketing",
+      "CorrectedKeyword": null,
+      "UseExactKeywordFlag": false,
+      "SuggestedKeyword": null,
+      "ExecuteSpellCheckFlag": true,
+      "Location": null,
+      "LocationId": null,
+      "Radius": 0,
+      "RadiusUnit": "MI",
+      "SelectedTitlesFacet": null,
+      "SelectedCategoriesFacet": null,
+      "SelectedPostingDatesFacet": null,
+      "SelectedLocationsFacet": null,
+      "LastSelectedFacet": null,
+      "Facets": "TITLES;LOCATIONS;LOCATION_LEVEL1;LOCATION_LEVEL2;LOCATION_LEVEL3;CATEGORIES;POSTING_DATES;WORK_LOCATIONS;FLEX_FIELDS;ORGANIZATIONS;WORKPLACE_TYPES",
+      "Offset": 0,
+      "Limit": 25,
+      "SortBy": "POSTING_DATES_DESC",
+      "TotalJobsCount": 561,
+      "Latitude": null,
+      "Longitude": null,
+      "SiteNumber": "CX_1",
+      "JobFamilyId": null,
+      "PostingStartDate": null,
+      "PostingEndDate": null,
+      "SelectedWorkLocationsFacet": null,
+      "RequisitionId": null,
+      "CandidateNumber": null,
+      "WorkLocationZipCode": null,
+      "WorkLocationCountryCode": null,
+      "SelectedFlexFieldsFacets": null,
+      "OrganizationId": null,
+      "SelectedOrganizationsFacet": null,
+      "UserTargetFacetName": null,
+      "UserTargetFacetInputTerm": null,
+      "HotJobFlag": null,
+      "WorkplaceType": null,
+      "SelectedWorkplaceTypesFacet": null,
+      "BotQRShortCode": null,
+      "requisitionList": [
+        {
+          "Id": "25907",
+          "Title": "Sales Executive  (Hibiya)",
+          "PostedDate": "2026-10-19",
+          "PostingEndDate": null,
+          "Language": "US",
+          "PrimaryLocationCountry": "JP",
+          "GeographyId": 300000000228813,
+          "HotJobFlag": false,
+          "WorkplaceTypeCode": "ORA_ON_SITE",
+          "JobFamily": null,
+          "JobFunction": null,
+          "WorkerType": null,
+          "ContractType": null,
+          "ManagerLevel": null,
+          "JobSchedule": null,
+          "JobShift": null,
+          "JobType": null,
+          "StudyLevel": null,
+          "DomesticTravelRequired": null,
+          "InternationalTravelRequired": null,
+          "WorkDurationYears": null,
+          "WorkDurationMonths": null,
+          "WorkHours": null,
+          "WorkDays": null,
+          "LegalEmployer": null,
+          "BusinessUnit": null,
+          "Department": null,
+          "Organization": null,
+          "BusinessUnitId": 300000006012513,
+          "LegalEmployerId": 300000001705189,
+          "OrganizationId": 1,
+          "MediaThumbURL": null,
+          "ShortDescriptionStr": "",
+          "PrimaryLocation": "Japan",
+          "Distance": 1792368000000.0,
+          "TrendingFlag": false,
+          "BeFirstToApplyFlag": true,
+          "Relevancy": 10.704778671264648,
+          "WorkplaceType": "On-site",
+          "ExternalQualificationsStr": null,
+          "ExternalResponsibilitiesStr": null,
+          "secondaryLocations": []
+        },
+        {
+          "Id": "26158",
+          "Title": "Sr Manager Marketing Data Science & Strategy",
+          "PostedDate": "2026-10-16",
+          "PostingEndDate": null,
+          "Language": "US",
+          "PrimaryLocationCountry": "US",
+          "GeographyId": 300000001746534,
+          "HotJobFlag": false,
+          "WorkplaceTypeCode": "ORA_HYBRID",
+          "JobFamily": null,
+          "JobFunction": null,
+          "WorkerType": null,
+          "ContractType": null,
+          "ManagerLevel": null,
+          "JobSchedule": null,
+          "JobShift": null,
+          "JobType": null,
+          "StudyLevel": null,
+          "DomesticTravelRequired": null,
+          "InternationalTravelRequired": null,
+          "WorkDurationYears": null,
+          "WorkDurationMonths": null,
+          "WorkHours": null,
+          "WorkDays": null,
+          "LegalEmployer": null,
+          "BusinessUnit": null,
+          "Department": null,
+          "Organization": null,
+          "BusinessUnitId": 300000006958688,
+          "LegalEmployerId": 300000001705030,
+          "OrganizationId": 1,
+          "MediaThumbURL": null,
+          "ShortDescriptionStr": "",
+          "PrimaryLocation": "Orlando, FL, United States",
+          "Distance": 1792108800000.0,
+          "TrendingFlag": false,
+          "BeFirstToApplyFlag": false,
+          "Relevancy": 50.74605941772461,
+          "WorkplaceType": "Hybrid",
+          "ExternalQualificationsStr": null,
+          "ExternalResponsibilitiesStr": null,
+          "secondaryLocations": []
+        },
+        {
+          "Id": "26302",
+          "Title": "Asst Manager In House Marketing I",
+          "PostedDate": "2026-10-16",
+          "PostingEndDate": null,
+          "Language": "US",
+          "PrimaryLocationCountry": "US",
+          "GeographyId": 300000001753310,
+          "HotJobFlag": false,
+          "WorkplaceTypeCode": "ORA_REMOTE",
+          "JobFamily": null,
+          "JobFunction": null,
+          "WorkerType": null,
+          "ContractType": null,
+          "ManagerLevel": null,
+          "JobSchedule": null,
+          "JobShift": null,
+          "JobType": null,
+          "StudyLevel": null,
+          "DomesticTravelRequired": null,
+          "InternationalTravelRequired": null,
+          "WorkDurationYears": null,
+          "WorkDurationMonths": null,
+          "WorkHours": null,
+          "WorkDays": null,
+          "LegalEmployer": null,
+          "BusinessUnit": null,
+          "Department": null,
+          "Organization": null,
+          "BusinessUnitId": 300000006012499,
+          "LegalEmployerId": 300000001705030,
+          "OrganizationId": 1,
+          "MediaThumbURL": null,
+          "ShortDescriptionStr": "",
+          "PrimaryLocation": "New York, NY, United States",
+          "Distance": 1792108800000.0,
+          "TrendingFlag": false,
+          "BeFirstToApplyFlag": false,
+          "Relevancy": 33.15282440185547,
+          "WorkplaceType": "Remote",
+          "ExternalQualificationsStr": null,
+          "ExternalResponsibilitiesStr": null,
+          "secondaryLocations": []
+        }
+      ],
+      "categoriesFacet": [
+        {
+          "Id": 300000007311209,
+          "Name": "Sales & Marketing",
+          "TotalCount": 503
+        },
+        {
+          "Id": 300001926929587,
+          "Name": "Commercial",
+          "TotalCount": 18
+        },
+        {
+          "Id": 300000007311203,
+          "Name": "Telemarketing",
+          "TotalCount": 8
+        }
+      ],
+      "locationsFacet": [
+        {
+          "Id": 300000000229164,
+          "Name": "United States",
+          "TotalCount": 514
+        },
+        {
+          "Id": 300000001708178,
+          "Name": "FL, United States",
+          "TotalCount": 93
+        },
+        {
+          "Id": 300000001708180,
+          "Name": "HI, United States",
+          "TotalCount": 59
+        }
+      ],
+      "postingDatesFacet": [
+        {
+          "Id": 7,
+          "Name": "Less than 7 days",
+          "TotalCount": 66
+        },
+        {
+          "Id": 30,
+          "Name": "Less than 30 days",
+          "TotalCount": 356
+        },
+        {
+          "Id": 31,
+          "Name": "Greater than 30 days",
+          "TotalCount": 205
+        }
+      ],
+      "titlesFacet": [
+        {
+          "Id": "LOC",
+          "Name": "Local Marketing",
+          "TotalCount": 239
+        },
+        {
+          "Id": "SAL",
+          "Name": "Sales",
+          "TotalCount": 182
+        },
+        {
+          "Id": "SMS",
+          "Name": "Sales & Marketing Support",
+          "TotalCount": 31
+        }
+      ],
+      "workLocationsFacet": [
+        {
+          "Id": 300000008109395,
+          "Name": "Lagoon Tower by Hilton Grand Vacations Club",
+          "TotalCount": 14
+        },
+        {
+          "Id": 300000008109437,
+          "Name": "HGV Waikoloa Sales & Marketing",
+          "TotalCount": 13
+        },
+        {
+          "Id": 300000008111714,
+          "Name": "Tokyo Office",
+          "TotalCount": 13
+        }
+      ],
+      "flexFieldsFacet": [
+        {
+          "Name": "AttributeChar6",
+          "Label": "Area of Talent"
+        },
+        {
+          "Name": "AttributeChar7",
+          "Label": "Salary Range"
+        },
+        {
+          "Name": "AttributeChar9",
+          "Label": "HR Division"
+        }
+      ],
+      "organizationsFacet": [
+        {
+          "Id": 1,
+          "Name": "Hilton Grand Vacations",
+          "TotalCount": 557
+        }
+      ],
+      "workplaceTypesFacet": [
+        {
+          "Id": "ORA_ON_SITE",
+          "Name": "On-site",
+          "TotalCount": 538
+        },
+        {
+          "Id": "ORA_REMOTE",
+          "Name": "Remote",
+          "TotalCount": 12
+        },
+        {
+          "Id": "ORA_HYBRID",
+          "Name": "Hybrid",
+          "TotalCount": 11
+        }
+      ]
+    }
+  ],
+  "count": 1,
+  "hasMore": false,
+  "limit": 200,
+  "offset": 0,
+  "links": [
+    {
+      "rel": "self",
+      "href": "https://efuq.fa.us6.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEJobRequisitions",
+      "name": "recruitingCEJobRequisitions",
+      "kind": "collection"
+    },
+    {
+      "rel": "action",
+      "href": "https://efuq.fa.us6.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEJobRequisitions/action/getRequisitionsLocationCoordinates",
+      "name": "getRequisitionsLocationCoordinates",
+      "kind": "other"
+    },
+    {
+      "rel": "action",
+      "href": "https://efuq.fa.us6.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEJobRequisitions/action/getRequisitionDetailsForMap",
+      "name": "getRequisitionDetailsForMap",
+      "kind": "other"
+    }
+  ]
+}

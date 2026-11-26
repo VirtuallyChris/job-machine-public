@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#f7f6f3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0a0c" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Jobs">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>Sign in · Jobs</title>
+<script src="/theme.js"></script>
+<link rel="stylesheet" href="/app.css">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+</head>
+<body>
+<main class="login-wrap">
+  <form class="login-card" id="login-form" method="post" action="/api/login" autocomplete="on">
+    <div class="brand-row"><span class="logo" aria-hidden="true"></span><h1>Job Machine</h1></div>
+    <p class="login-sub">Sign in to see your job search. This device stays signed in for 30 days.</p>
+    <label class="login-field" for="username">Username</label>
+    <input id="username" name="username" type="text" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" required autofocus>
+    <label class="login-field" for="password">Password</label>
+    <input id="password" name="password" type="password" autocomplete="current-password" required>
+    <p id="login-msg" class="err" role="status"></p>
+    <button type="submit" class="btn primary wide" id="login-btn">Sign in</button>
+  </form>
+</main>
+<script src="/login.js"></script>
+</body>
+</html>

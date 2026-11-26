@@ -1,0 +1,144 @@
+{
+  "itemID": "9201866609463_1",
+  "postingInstructions": [],
+  "links": [],
+  "additionalProperties": {},
+  "requisitionTitle": "Senior Creative Director",
+  "postDate": "2026-07-10T14:14:00.000-04:00",
+  "screeningRequirements": [],
+  "organizationalUnits": [],
+  "workLevelCode": {
+    "shortName": "Full-time"
+  },
+  "sponsoredVisaTypeCodes": [],
+  "customFieldGroup": {
+    "dateFields": [
+      {
+        "dateValue": "2026-07-10T14:14Z",
+        "nameCode": {
+          "codeValue": "PostingDate"
+        }
+      },
+      {
+        "dateValue": "2026-10-19T01:14Z",
+        "nameCode": {
+          "codeValue": "CurrentServerDateTime"
+        }
+      }
+    ],
+    "indicatorFields": [
+      {
+        "indicatorValue": false,
+        "nameCode": {
+          "codeValue": "PriortyStatusFlag"
+        }
+      },
+      {
+        "indicatorValue": false,
+        "nameCode": {
+          "codeValue": "InternalPostingFlag"
+        }
+      },
+      {
+        "indicatorValue": true,
+        "nameCode": {
+          "codeValue": "MinValue"
+        }
+      },
+      {
+        "indicatorValue": true,
+        "nameCode": {
+          "codeValue": "IsVsidApplicable"
+        }
+      },
+      {
+        "indicatorValue": false,
+        "nameCode": {
+          "codeValue": "IsSassDlReqForExtPostFlag"
+        }
+      },
+      {
+        "indicatorValue": false,
+        "nameCode": {
+          "codeValue": "IsSassDlReqForIntPostFlag"
+        }
+      },
+      {
+        "indicatorValue": false,
+        "nameCode": {
+          "codeValue": "IsMonetaryFlag"
+        }
+      },
+      {
+        "indicatorValue": false,
+        "nameCode": {
+          "codeValue": "IsNonMonetaryFlag"
+        }
+      }
+    ],
+    "numberFields": [
+      {
+        "numberValue": 0.0,
+        "categoryCode": {
+          "codeValue": "ApplicantCount"
+        }
+      },
+      {
+        "categoryCode": {
+          "codeValue": "AwardAmount"
+        }
+      }
+    ],
+    "stringFields": [
+      {
+        "stringValue": "582026",
+        "nameCode": {
+          "codeValue": "ExternalJobID"
+        }
+      },
+      {
+        "nameCode": {
+          "codeValue": "CareerCenterRefId"
+        }
+      },
+      {
+        "nameCode": {
+          "codeValue": "GuidelineOid"
+        }
+      },
+      {
+        "nameCode": {
+          "codeValue": "CurrencySymbolOrCode"
+        }
+      },
+      {
+        "stringValue": "",
+        "nameCode": {
+          "codeValue": "HomeDepartment"
+        }
+      },
+      {
+        "nameCode": {
+          "codeValue": "JobClass"
+        }
+      }
+    ]
+  },
+  "clientRequisitionID": "1194",
+  "requisitionDescription": "<p data-pasted=\"true\">Job Summary:</p><p>The Senior Creative Director has the responsibility of all the Creative Directors job description while in addition leading the Creative Director team during the development of guest-facing attractions, experiences and environments within lands of the theme park. This role is responsible for managing/mentoring the development of all the Creative Director teams ensuring the creative vision, narrative, and guest experience across multiple attractions and lands remains consistent throughout the project. The Senior Creative Director works in close collaboration with all Creative Directors, IP stakeholders, narrative teams, and cross-disciplinary design and production teams to ensure creative alignment and excellence from concept through execution.</p><p>Essential Functions:</p><p>1.<span style=\"white-space:pre;\">&nbsp; &nbsp;&nbsp;</span>Creative Vision &amp; Storytelling</p><p>&bull;<span style=\"white-space:pre;\">&nbsp; &nbsp;&nbsp;</span>Mentor and lead the development of attraction narratives in collaboration with IP holders and internal narrative teams.</p><p>&bull;<span style=\"white-space:pre;\">&nbsp; &nbsp;&nbsp;</span>Ensure all story elements align with brand guidelines and deliver compelling guest experiences.</p><p>&bull;<span style=\"white-space:pre;\">&nbsp; &nbsp;&nbsp;</span>Guide the integration of IP into all aspects of the attraction from concept through execution.&nbsp;</p><p>&bull;<span style=\"white-space:pre;\">&nbsp; &nbs…[TRUNCATED]",
+  "requisitionLocations": [
+    {
+      "aliasNames": [],
+      "address": {
+        "cityName": "Orlando",
+        "countrySubdivisionLevel1": {
+          "codeValue": "FL"
+        },
+        "postalCode": "32835"
+      },
+      "nameCode": {
+        "shortName": " Orlando, FL, US"
+      }
+    }
+  ]
+}

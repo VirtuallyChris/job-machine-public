@@ -1,0 +1,128 @@
+{
+  "id": "744000153836449",
+  "name": " Sr. Director, Marketing & Creative Operations",
+  "uuid": "83d7e047-37aa-476b-b051-24b73afd38b2",
+  "jobId": "879b97c6-ba1a-49a0-8983-0344cb25f2c9",
+  "jobAdId": "425de255-230a-481c-9d73-9763552712fa",
+  "defaultJobAd": true,
+  "refNumber": "REF3135J",
+  "company": {
+    "name": "Vuori, Inc",
+    "identifier": "VuoriInc"
+  },
+  "location": {
+    "city": "Carlsbad",
+    "region": "CA",
+    "country": "us",
+    "address": "5600 Avenida Encinas",
+    "postalCode": "92008",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "33.1264525",
+    "longitude": "-117.3268108",
+    "fullLocation": "Carlsbad, CA, United States"
+  },
+  "customField": [
+    {
+      "fieldId": "63bc660efccbc156feb67ebb",
+      "fieldLabel": "City",
+      "valueId": "ce8f8735-d1cf-4ec8-81a4-19fb8e010118",
+      "valueLabel": "Carlsbad, CA"
+    },
+    {
+      "fieldId": "63dc50dd762aa81747c3aa64",
+      "fieldLabel": "Hiring Manager Title",
+      "valueLabel": "Chief Marketing Officer"
+    },
+    {
+      "fieldId": "COUNTRY",
+      "fieldLabel": "Country/Region",
+      "valueId": "us",
+      "valueLabel": "United States"
+    },
+    {
+      "fieldId": "63bcb8b23b624e0f8c60aab8",
+      "fieldLabel": "Workplace Type",
+      "valueId": "34c75fac-dfcb-450c-a166-a31572ad5494",
+      "valueLabel": "Onsite"
+    },
+    {
+      "fieldId": "63bcb91ba7ceb91bbe6a15c4",
+      "fieldLabel": "Hiring Manager Name",
+      "valueLabel": "Carey Collins Krug"
+    },
+    {
+      "fieldId": "63852e61c68b5935bb4a3b99",
+      "fieldLabel": "Department",
+      "valueId": "3918048",
+      "valueLabel": "HQ - Brand Marketing"
+    },
+    {
+      "fieldId": "63852e61c68b5935bb4a3b98",
+      "fieldLabel": "Brands",
+      "valueId": "default",
+      "valueLabel": "Vuori, Inc"
+    }
+  ],
+  "releasedDate": "2026-10-06T18:17:21.021Z",
+  "creator": {
+    "name": "",
+    "avatarUrl": ""
+  },
+  "postingUrl": "https://jobs.smartrecruiters.com/VuoriInc/744000153836449--sr-director-marketing-creative-operations",
+  "applyUrl": "https://jobs.smartrecruiters.com/VuoriInc/744000153836449--sr-director-marketing-creative-operations?oga=true",
+  "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/VuoriInc/publication/83d7e047-37aa-476b-b051-24b73afd38b2?dcr_ci=VuoriInc",
+  "jobAd": {
+    "sections": {
+      "companyDescription": {
+        "title": "Company Description",
+        "text": "<p>Vuori is re-defining what athletic apparel looks like: built to move and sweat in but designed with a casual aesthetic to transition into everyday life. We draw inspiration from an active coastal California lifestyle; an integration of fitness, creative expression and life. Our high energy fast paced retail environment is reflected in the clothes we make. We aim to inspire others to take on all aspects of their lives with clarity, enthusiasm and purpose…while having a lot of fun along the way. We are proud to be an outlet for opportunity and for personal growth and success.</p>"
+      },
+      "jobDescription": {
+        "title": "Job Description",
+        "text": "<p>We are looking for a visionary Marketing and Creative Operations leader ready to help shape the next chapter of Vuori's story. As Senior Director of Marketing and Creative Ops, you will oversee the strategy, systems and production engine that bring our brand to life across every channel and touchpoint. You will lead a talented team of marketers and creatives, building the processes and structure. This is a good opportunity to shape how a category defining apparel brand tells its story, partnering closely with our CMO and executive team to ensure our creative output is as ambitious and disciplined as our growth.&#xa0;</p><p><strong>What you'll get to do:</strong></p><ul><li>Serves as the operational backbone of the Marketing and Creative organization, responsible for driving end-to-end execution, cross-functional alignment, and organizational efficiency across all marketing and creative teams.&#xa0;</li></ul><p><em>Strategic Leadership&#xa0;</em></p><ul><li>Lead end-to-end marketing and creative operations to define and drive operational vision, structure, prioritization and long-term roadmap&#xa0;</li><li>Set priorities and workflows that connect brand strategy to creative pipeline, from briefing and resourcing through review and delivery, to execution across all Commercial Channels&#xa0;</li><li>Partner with the CMO and executive leadership to align marketing execution with business objectives and marketing goals&#xa0;</li><li>Champion operational excellence and continuou…[TRUNCATED]"
+      },
+      "qualifications": {
+        "title": "Qualifications",
+        "text": "<p><strong>Who you are:</strong></p><ul><li>Bachelor's degree or equivalent years of experience preferred&#xa0;</li><li>12+ years of experience in marketing, creative or brand ops leadership roles, including 7+ years in a management capacity&#xa0;</li><li>Proven track record building and scaling creative operations or marketing operations functions within a fast-growing consumer brand&#xa0;</li><li>Strong experience managing cross-functional teams spanning creative, marketing strategy and production&#xa0;</li><li>Deep understanding of GTM and integrated marketing across commercial channels&#xa0;</li><li>Excellent leadership and people management skills, with experience building and developing high-performing teams&#xa0;</li><li>Strong project management and organizational skills, with the ability to manage multiple priorities in a fast-paced environment&#xa0;</li><li>Passion for apparel, fitness, and the active lifestyle space strongly preferred&#xa0;</li></ul>"
+      },
+      "additionalInformation": {
+        "title": "Additional Information",
+        "text": "<p><strong>Our investment in you:</strong></p><p>At Vuori, we’re proud to offer the following to our employees:&#xa0;</p><ul><li>Health Insurance&#xa0;</li><li>Savings and Retirement Plan&#xa0;&#xa0;</li><li>Employee Assistance Program&#xa0;</li><li>Generous Vuori Discount &amp; Industry Perks&#xa0;</li><li>Paid Time Off&#xa0;&#xa0;</li><li>Wellness &amp; Fitness benefits&#xa0;&#xa0;</li></ul><p>The salary range for this role is $197,500 per year - $250,000 per year.&#xa0;This role is bonus eligible.&#xa0;</p><p>Vuori is proud to be an Equal Opportunity/Affirmative Action employer. All qualified applicants will receive consideration for employment without regard to sex, gender identity, sexual orientation, race, color, religion, national origin, disability, protected Veteran status, age, or any other characteristic protected by law.&#xa0;&#xa0;</p><p>All your information will be kept confidential according to EEO guidelines.</p>"
+      }
+    }
+  },
+  "compensation": {
+    "min": 197500,
+    "max": 250000,
+    "currency": "USD",
+    "period": "YEARLY"
+  },
+  "active": true,
+  "visibility": "PUBLIC",
+  "industry": {
+    "id": "apparel_and_fashion",
+    "label": "Apparel And Fashion"
+  },
+  "function": {
+    "id": "marketing",
+    "label": "Marketing"
+  },
+  "department": {
+    "id": 3918048,
+    "label": "HQ - Brand Marketing"
+  },
+  "experienceLevel": {
+    "id": "director",
+    "label": "Director"
+  },
+  "typeOfEmployment": {
+    "id": "permanent",
+    "label": "Full-time"
+  },
+  "language": {
+    "code": "en",
+    "label": "English",
+    "labelNative": "English (US)"
+  }
+}

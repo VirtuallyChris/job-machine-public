@@ -1,0 +1,491 @@
+{
+  "jobRequisitions": [
+    {
+      "itemID": "9201883245894_1",
+      "postingInstructions": [],
+      "links": [],
+      "additionalProperties": {},
+      "requisitionTitle": "Desktop Support Technician",
+      "postDate": "2026-08-25T16:24:00.000-04:00",
+      "screeningRequirements": [],
+      "organizationalUnits": [],
+      "workLevelCode": {
+        "shortName": "Full-time"
+      },
+      "sponsoredVisaTypeCodes": [],
+      "customFieldGroup": {
+        "dateFields": [
+          {
+            "dateValue": "2026-08-25T16:24Z",
+            "nameCode": {
+              "codeValue": "PostingDate"
+            }
+          },
+          {
+            "dateValue": "2026-10-19T00:57Z",
+            "nameCode": {
+              "codeValue": "CurrentServerDateTime"
+            }
+          }
+        ],
+        "indicatorFields": [
+          {
+            "indicatorValue": false,
+            "nameCode": {
+              "codeValue": "PriortyStatusFlag"
+            }
+          },
+          {
+            "indicatorValue": false,
+            "nameCode": {
+              "codeValue": "InternalPostingFlag"
+            }
+          },
+          {
+            "indicatorValue": true,
+            "nameCode": {
+              "codeValue": "MinValue"
+            }
+          },
+          {
+            "indicatorValue": true,
+            "nameCode": {
+              "codeValue": "IsVsidApplicable"
+            }
+          },
+          {
+            "indicatorValue": false,
+            "nameCode": {
+              "codeValue": "IsSassDlReqForExtPostFlag"
+            }
+          },
+          {
+            "indicatorValue": false,
+            "nameCode": {
+              "codeValue": "IsSassDlReqForIntPostFlag"
+            }
+          },
+          {
+            "indicatorValue": false,
+            "nameCode": {
+              "codeValue": "IsMonetaryFlag"
+            }
+          },
+          {
+            "indicatorValue": false,
+            "nameCode": {
+              "codeValue": "IsNonMonetaryFlag"
+            }
+          }
+        ],
+        "numberFields": [
+          {
+            "numberValue": 0.0,
+            "categoryCode": {
+              "codeValue": "ApplicantCount"
+            }
+          },
+          {
+            "categoryCode": {
+              "codeValue": "AwardAmount"
+            }
+          }
+        ],
+        "stringFields": [
+          {
+            "stringValue": "586156",
+            "nameCode": {
+              "codeValue": "ExternalJobID"
+            }
+          },
+          {
+            "nameCode": {
+              "codeValue": "CareerCenterRefId"
+            }
+          },
+          {
+            "nameCode": {
+              "codeValue": "GuidelineOid"
+            }
+          },
+          {
+            "nameCode": {
+              "codeValue": "CurrencySymbolOrCode"
+            }
+          },
+          {
+            "stringValue": "",
+            "nameCode": {
+              "codeValue": "HomeDepartment"
+            }
+          },
+          {
+            "nameCode": {
+              "codeValue": "JobClass"
+            }
+          }
+        ]
+      },
+      "clientRequisitionID": "1204",
+      "requisitionLocations": [
+        {
+          "aliasNames": [],
+          "address": {
+            "cityName": "Orlando",
+            "countrySubdivisionLevel1": {
+              "codeValue": "FL"
+            },
+            "postalCode": "32835"
+          },
+          "nameCode": {
+            "shortName": " Orlando, FL, US"
+          }
+        }
+      ]
+    },
+    {
+      "itemID": "9201873569857_1",
+      "postingInstructions": [],
+      "links": [],
+      "additionalProperties": {},
+      "requisitionTitle": "Information Technology Director",
+      "postDate": "2026-07-30T17:44:00.000-04:00",
+      "screeningRequirements": [],
+      "organizationalUnits": [],
+      "workLevelCode": {
+        "shortName": "Full-time"
+      },
+      "sponsoredVisaTypeCodes": [],
+      "customFieldGroup": {
+        "dateFields": [
+          {
+            "dateValue": "2026-07-30T17:44Z",
+            "nameCode": {
+              "codeValue": "PostingDate"
+            }
+          },
+          {
+            "dateValue": "2026-10-19T00:57Z",
+            "nameCode": {
+              "codeValue": "CurrentServerDateTime"
+            }
+          }
+        ],
+        "indicatorFields": [
+          {
+            "indicatorValue": false,
+            "nameCode": {
+              "codeValue": "PriortyStatusFlag"
+            }
+          },
+          {
+            "indicatorValue": false,
+            "nameCode": {
+              "codeValue": "InternalPostingFlag"
+            }
+          },
+          {
+            "indicatorValue": true,
+            "nameCode": {
+              "codeValue": "MinValue"
+            }
+          },
+          {
+            "indicatorValue": true,
+            "nameCode": {
+              "codeValue": "IsVsidApplicable"
+            }
+          },
+          {
+            "indicatorValue": false,
+            "nameCode": {
+              "codeValue": "IsSassDlReqForExtPostFlag"
+            }
+          },
+          {
+            "indicatorValue": false,
+            "nameCode": {
+              "codeValue": "IsSassDlReqForIntPostFlag"
+            }
+          },
+          {
+            "indicatorValue": false,
+            "nameCode": {
+              "codeValue": "IsMonetaryFlag"
+            }
+          },
+          {
+            "indicatorValue": false,
+            "nameCode": {
+              "codeValue": "IsNonMonetaryFlag"
+            }
+          }
+        ],
+        "numberFields": [
+          {
+            "numberValue": 0.0,
+            "categoryCode": {
+              "codeValue": "ApplicantCount"
+            }
+          },
+          {
+            "categoryCode": {
+              "codeValue": "AwardAmount"
+            }
+          }
+        ],
+        "stringFields": [
+          {
+            "stringValue": "583434",
+            "nameCode": {
+              "codeValue": "ExternalJobID"
+            }
+          },
+          {
+            "nameCode": {
+              "codeValue": "CareerCenterRefId"
+            }
+          },
+          {
+            "nameCode": {
+              "codeValue": "GuidelineOid"
+            }
+          },
+          {
+            "nameCode": {
+              "codeValue": "CurrencySymbolOrCode"
+            }
+          },
+          {
+            "stringValue": "",
+            "nameCode": {
+              "codeValue": "HomeDepartment"
+            }
+          },
+          {
+            "stringValue": "Director",
+            "nameCode": {
+              "codeValue": "JobClass"
+            }
+          }
+        ]
+      },
+      "clientRequisitionID": "1202",
+      "requisitionLocations": [
+        {
+          "aliasNames": [],
+          "address": {
+            "cityName": "Orlando",
+            "countrySubdivisionLevel1": {
+              "codeValue": "FL"
+            },
+            "postalCode": "32835"
+          },
+          "nameCode": {
+            "shortName": " Orlando, FL, US"
+          }
+        }
+      ]
+    },
+    {
+      "itemID": "9201866609463_1",
+      "postingInstructions": [],
+      "links": [],
+      "additionalProperties": {},
+      "requisitionTitle": "Senior Creative Director",
+      "postDate": "2026-07-10T14:14:00.000-04:00",
+      "screeningRequirements": [],
+      "organizationalUnits": [],
+      "workLevelCode": {
+        "shortName": "Full-time"
+      },
+      "sponsoredVisaTypeCodes": [],
+      "customFieldGroup": {
+        "dateFields": [
+          {
+            "dateValue": "2026-07-10T14:14Z",
+            "nameCode": {
+              "codeValue": "PostingDate"
+            }
+          },
+          {
+            "dateValue": "2026-10-19T00:57Z",
+            "nameCode": {
+              "codeValue": "CurrentServerDateTime"
+            }
+          }
+        ],
+        "indicatorFields": [
+          {
+            "indicatorValue": false,
+            "nameCode": {
+              "codeValue": "PriortyStatusFlag"
+            }
+          },
+          {
+            "indicatorValue": false,
+            "nameCode": {
+              "codeValue": "InternalPostingFlag"
+            }
+          },
+          {
+            "indicatorValue": true,
+            "nameCode": {
+              "codeValue": "MinValue"
+            }
+          },
+          {
+            "indicatorValue": true,
+            "nameCode": {
+              "codeValue": "IsVsidApplicable"
+            }
+          },
+          {
+            "indicatorValue": false,
+            "nameCode": {
+              "codeValue": "IsSassDlReqForExtPostFlag"
+            }
+          },
+          {
+            "indicatorValue": false,
+            "nameCode": {
+              "codeValue": "IsSassDlReqForIntPostFlag"
+            }
+          },
+          {
+            "indicatorValue": false,
+            "nameCode": {
+              "codeValue": "IsMonetaryFlag"
+            }
+          },
+          {
+            "indicatorValue": false,
+            "nameCode": {
+              "codeValue": "IsNonMonetaryFlag"
+            }
+          }
+        ],
+        "numberFields": [
+          {
+            "numberValue": 0.0,
+            "categoryCode": {
+              "codeValue": "ApplicantCount"
+            }
+          },
+          {
+            "categoryCode": {
+              "codeValue": "AwardAmount"
+            }
+          }
+        ],
+        "stringFields": [
+          {
+            "stringValue": "582026",
+            "nameCode": {
+              "codeValue": "ExternalJobID"
+            }
+          },
+          {
+            "nameCode": {
+              "codeValue": "CareerCenterRefId"
+            }
+          },
+          {
+            "nameCode": {
+              "codeValue": "GuidelineOid"
+            }
+          },
+          {
+            "nameCode": {
+              "codeValue": "CurrencySymbolOrCode"
+            }
+          },
+          {
+            "stringValue": "",
+            "nameCode": {
+              "codeValue": "HomeDepartment"
+            }
+          },
+          {
+            "nameCode": {
+              "codeValue": "JobClass"
+            }
+          }
+        ]
+      },
+      "clientRequisitionID": "1194",
+      "requisitionLocations": [
+        {
+          "aliasNames": [],
+          "address": {
+            "cityName": "Orlando",
+            "countrySubdivisionLevel1": {
+              "codeValue": "FL"
+            },
+            "postalCode": "32835"
+          },
+          "nameCode": {
+            "shortName": " Orlando, FL, US"
+          }
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "startSequence": 1,
+    "totalNumber": 6,
+    "links": [
+      {
+        "schema": "LOCATION",
+        "payLoadArguments": [
+          {
+            "argumentPath": "9201500461596_1",
+            "argumentValue": "Hybrid"
+          },
+          {
+            "argumentPath": "9201500461738_1",
+            "argumentValue": "Hybrid/Remote, Orlando, US"
+          },
+          {
+            "argumentPath": "9201500461487_1",
+            "argumentValue": "Remote"
+          }
+        ]
+      },
+      {
+        "schema": "WORKER CATEGORY",
+        "payLoadArguments": [
+          {
+            "argumentPath": "1:137",
+            "argumentValue": "Part-time"
+          },
+          {
+            "argumentPath": "1:139",
+            "argumentValue": "Seasonal"
+          },
+          {
+            "argumentPath": "1:133",
+            "argumentValue": "Contract"
+          }
+        ]
+      },
+      {
+        "schema": "JOB CLASS",
+        "payLoadArguments": [
+          {
+            "argumentPath": "1:156",
+            "argumentValue": "Technical"
+          },
+          {
+            "argumentPath": "9201668229323_1",
+            "argumentValue": "Hourly"
+          },
+          {
+            "argumentPath": "1:155",
+            "argumentValue": "Sales "
+          }
+        ]
+      }
+    ]
+  }
+}

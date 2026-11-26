@@ -1,0 +1,97 @@
+{
+  "jobPostings": [
+    {
+      "clientNamespace": "brightline",
+      "jobBoardId": 4,
+      "jobPostingId": 1625,
+      "jobReqId": 350,
+      "jobTitle": "Senior Marketing Analyst – Adobe CJA/AJO & Databricks",
+      "jobDescription": "Your Purpose\nWe are seeking a highly technical and strategic Senior Marketing Analyst to drive data-informed decision-making across our marketing organization. As a key member of the marketing team, you will leverage advanced analytics to connect marketing investments directly to commercial business outcomes. You will own the end-to-end analytics process, including data aggregation from various sources to create seamless views of consumer segment performance over time. Your expertise in utilizing Adobe Journey Optimizer (AJO), Customer Journey Analytics (CJA), and Databricks will be instrumental in aggregating complex data sets, applying reliable attribution, and deriving insights on business performance.\n&nbsp;\nKey Responsibilities\n\nAdobe CJA/AJO &amp; Databricks Expertise: Architect, maintain, and utilize Adobe Customer Journey Analytics (CJA), Adobe Journey Optimizer (AJO), and Databricks to unify data sources, enabling holistic, cross-channel business analysis.\nAttribution Modeling &amp; ROI: Build and refine multi-touch attribution models to accurately assign credit to paid advertising channels and analyze the impact on conversion, CPA, AOV, and ROAS by customer segment\nMarketing Activity &amp; Investment Analysis: Link marketing expenditure across campaigns, channels, and content to commercial business outcomes (pipeline, revenue, CAC), providing recommendations for budget and investment optimization across customer segments. Collaborate with agency partners to evaluate…[TRUNCATED]",
+      "hasVirtualLocation": false,
+      "postingStartTimestampUTC": "2026-05-22T04:00:00+00:00",
+      "postingExpiryTimestampUTC": null,
+      "isEvergreen": false,
+      "reapplyPeriodDays": null,
+      "postingLocations": [
+        {
+          "formattedAddress": "Miami HQ Office, 350 NW 1st Avenue, Miami, Florida, United States of America",
+          "locationId": 1002,
+          "locationType": 1,
+          "isoCountryCode": "US",
+          "stateCode": "FL",
+          "cityName": "Miami",
+          "coordinates": "lat:25.7773957;lng:-80.1954118"
+        }
+      ],
+      "postingAppliedStatus": {
+        "jobPostingId": 1625,
+        "hasApplied": false,
+        "canApplyAgain": true
+      },
+      "searchScore": 2.799999952316284
+    },
+    {
+      "clientNamespace": "brightline",
+      "jobBoardId": 4,
+      "jobPostingId": 2048,
+      "jobReqId": 489,
+      "jobTitle": "Train Attendant - Orlando",
+      "jobDescription": "Your Purpose:\n&nbsp;\nAs a Train Attendant, you will be an integral part of the Onboard Service team, playing a crucial role in ensuring a safe and enjoyable experience for our Guests. \n&nbsp;\nIf you&rsquo;re a people-person looking for a role where you&rsquo;ll be empowered to own your zone, inspired to learn, and have the confidence to bounce back from setbacks, this is the perfect opportunity!\n&nbsp;\nPay rate - $20.00 an hour plus tips&nbsp;\n&nbsp;\nYour Role [Essential Functions]: \nGuest Services\n\nAssist Guests in locating their seats and escort them as appropriate. Provide assistance with Guest baggage where feasible. Confirming seat assignments\nProvide Food &amp; Beverage service to Guests throughout the train, using strategic selling techniques (QR ordering, cart service).\nHave complete knowledge of all F&amp;B menu offerings.\nPrepare and serve hot and cold beverages along with snacks, adhering to Company standards; ensure Guests are satisfied with their selections and engage in friendly conversation throughout.\nServe alcoholic beverages adhering to the Company's established standards, including visually checking and verifying proper identification.\nAssist in handling, diffusing, and solving escalated Guest concerns in an open, friendly, professional, and confident manner.\nPay close attention to Guests with special needs, Guests with children, or Guests with heavy luggage, and assist as needed.\nEnsure that all possible assistance and information are provided to Guests du…[TRUNCATED]",
+      "hasVirtualLocation": false,
+      "postingStartTimestampUTC": "2026-10-16T04:00:00+00:00",
+      "postingExpiryTimestampUTC": null,
+      "isEvergreen": false,
+      "reapplyPeriodDays": null,
+      "postingLocations": [
+        {
+          "formattedAddress": "Orlando Station, 10705 Jeff Fuqua Blvd, Orlando, Florida, United States of America",
+          "locationId": 1008,
+          "locationType": 1,
+          "isoCountryCode": "US",
+          "stateCode": "FL",
+          "cityName": "Orlando",
+          "coordinates": "lat:28.413105;lng:-81.3101987"
+        }
+      ],
+      "postingAppliedStatus": {
+        "jobPostingId": 2048,
+        "hasApplied": false,
+        "canApplyAgain": true
+      },
+      "searchScore": 0.20000000298023224
+    },
+    {
+      "clientNamespace": "brightline",
+      "jobBoardId": 4,
+      "jobPostingId": 2003,
+      "jobReqId": 457,
+      "jobTitle": "Train Attendant",
+      "jobDescription": "Your Purpose:\n&nbsp;\nAs a Train Attendant, you will be an integral part of the Onboard Service team, playing a crucial role in ensuring a safe and enjoyable experience for our Guests. \n&nbsp;\nIf you&rsquo;re a people-person looking for a role where you&rsquo;ll be empowered to own your zone, inspired to learn, and have the confidence to bounce back from setbacks, this is the perfect opportunity!\n&nbsp;\nPay Rate $20.00 an hour&nbsp;\n&nbsp;\nYour Role [Essential Functions]: \nGuest Services\n\nAssist Guests in locating their seats and escort them as appropriate. Provide assistance with Guest baggage where feasible. Confirming seat assignments\nProvide Food &amp; Beverage service to Guests throughout the train, using strategic selling techniques (QR ordering, cart service).\nHave complete knowledge of all F&amp;B menu offerings.\nPrepare and serve hot and cold beverages along with snacks, adhering to Company standards; ensure Guests are satisfied with their selections and engage in friendly conversation throughout.\nServe alcoholic beverages adhering to the Company's established standards, including visually checking and verifying proper identification.\nAssist in handling, diffusing, and solving escalated Guest concerns in an open, friendly, professional, and confident manner.\nPay close attention to Guests with special needs, Guests with children, or Guests with heavy luggage, and assist as needed.\nEnsure that all possible assistance and information are provided to Guests during regular…[TRUNCATED]",
+      "hasVirtualLocation": false,
+      "postingStartTimestampUTC": "2026-09-28T04:00:00+00:00",
+      "postingExpiryTimestampUTC": null,
+      "isEvergreen": false,
+      "reapplyPeriodDays": null,
+      "postingLocations": [
+        {
+          "formattedAddress": "West Palm Beach station, 501 Evernia St, West Palm Beach, Florida, United States of America",
+          "locationId": 1016,
+          "locationType": 1,
+          "isoCountryCode": "US",
+          "stateCode": "FL",
+          "cityName": "West Palm Beach",
+          "coordinates": "lat:26.7119405;lng:-80.05541479999999"
+        }
+      ],
+      "postingAppliedStatus": {
+        "jobPostingId": 2003,
+        "hasApplied": false,
+        "canApplyAgain": true
+      },
+      "searchScore": 0.20000000298023224
+    }
+  ],
+  "maxCount": 9,
+  "offset": 0,
+  "count": 9
+}

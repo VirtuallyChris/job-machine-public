@@ -1,0 +1,10 @@
+{
+  "_about": "Who the documents and applications are for. Read by the app (apply kit file names) and by tools/tailor (resume letterhead, file names). Copy profile.example/ to profile/ and fill this in.",
+  "name": "Jane Doe",
+  "legalName": "Jane Q. Doe",
+  "email": "jane@example.com",
+  "phone": "(555) 010-0000",
+  "linkedin": "linkedin.com/in/janedoe",
+  "website": "janedoe.com",
+  "filePrefix": "Jane_Doe"
+}

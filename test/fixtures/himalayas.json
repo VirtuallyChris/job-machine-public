@@ -1,0 +1,145 @@
+{
+  "comments": "21/08/2026: Cursor pagination is now available and is the preferred way to page through the feed. Pass the nextCursor value from each response back as ?cursor=. It is faster than offset and will never return the same job twice. The offset parameter is deprecated and will be removed in a future release. 13/03/2026: The API has been updated to include the companySlug field in the response.",
+  "updatedAt": 1791585573,
+  "offset": 0,
+  "limit": 20,
+  "totalCount": 5000,
+  "jobs": [
+    {
+      "title": "Director, Brand Strategy & Partnerships",
+      "excerpt": "At LifeStance Health, we strive to help individuals, families, and communities with their mental health needs.",
+      "companyName": "LifeStance Health",
+      "companySlug": "lifestance-health",
+      "companyLogo": "https://cdn-images.himalayas.app/vp9ejri2asbydwthei1e1m6nxjus",
+      "employmentType": "Full Time",
+      "minSalary": 170000,
+      "maxSalary": 215000,
+      "salaryPeriod": "annual",
+      "seniority": [
+        "Director"
+      ],
+      "currency": "USD",
+      "locationRestrictions": [
+        "United States"
+      ],
+      "timezoneRestrictions": [
+        -10,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        14
+      ],
+      "categories": [
+        "Brand-Strategy-Director",
+        "Marketing-Director",
+        "Partnerships-Director",
+        "Brand-Manager",
+        "Marketing-Leader",
+        "Director-Of-Brand-Strategy",
+        "Brand-Partnerships-Director",
+        "Director-Of-Brand-Marketing",
+        "Strategic-Partnerships-Director"
+      ],
+      "parentCategories": [
+        "Marketing"
+      ],
+      "description": "<p>At <a href=\"https://himalayas.app/companies/lifestance-health\">LifeStance Health</a>, we strive to help individuals, families, and communities with their mental health needs. Everywhere. Every day. It’s a lofty goal; we know. But we make it happen with the best team in mental healthcare.</p><p>Thank you for taking the time to explore a career with us. As the fastest growing mental health practice group in the country, now is the perfect time to join our team!</p><p><i><a href=\"https://himalayas.app/companies/lifestance-health\">LifeStance Health</a> Values</i></p><ul>\n<li><p>Belonging: We cultivate a space where everyone can show up as their authentic self.</p></li>\n<li><p>Empathy: We seek out diverse perspectives and listen to learn without judgment.</p></li>\n<li><p>Courage: We are all accountable for doing the right thing - even when it's hard - because we know it's worth it.</p></li>\n<li><p>One Team: We realize our full potential when we work together towards our shared purpose.</p></li>\n</ul><p><i>Benefits</i><br>As a full-time employee of <a href=\"https://himalayas.app/companies/lifestance-health\">LifeStance Health</a>, the following benefits are offered: medical, dental, vision, AD&amp;D, short and long-term disability, and life insurance. Additional benefits include a 401k retirement savings with employer match, paid parental leave, paid time off, holiday pay and an Employee Assistance Program.</p><br><h3>ROLE OVERVIEW</h3><br><p>The <b>Director, Brand Strategy &amp;…[TRUNCATED]",
+      "pubDate": 1791585138,
+      "expiryDate": 1796769137,
+      "applicationLink": "https://himalayas.app/companies/lifestance-health/jobs/director-brand-strategy-partnerships",
+      "guid": "https://himalayas.app/companies/lifestance-health/jobs/director-brand-strategy-partnerships"
+    },
+    {
+      "title": "Senior Analyst – Financial Services Direct Mail Marketing Analytics",
+      "excerpt": "Job Description:We are seeking an experienced Senior Analyst – Financial Services Direct Mail Marketing Analytics professional to join our dynamic team.",
+      "companyName": "dentsu international",
+      "companySlug": "dentsu-international",
+      "companyLogo": "https://cdn-images.himalayas.app/6ld8li4f1ekn9czs2vasiw9fb6xk",
+      "employmentType": "Full Time",
+      "minSalary": 78000,
+      "maxSalary": 93338,
+      "salaryPeriod": "annual",
+      "seniority": [
+        "Senior"
+      ],
+      "currency": "USD",
+      "locationRestrictions": [
+        "United States"
+      ],
+      "timezoneRestrictions": [
+        -10,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        14
+      ],
+      "categories": [
+        "Senior-Analyst",
+        "Marketing-Analyst",
+        "Data-Analyst",
+        "Financial-Services-Analyst",
+        "Senior-Marketing-Analytics-Specialist",
+        "Senior-Marketing-Campaign-Analyst",
+        "Senior-Analytics-Specialist"
+      ],
+      "parentCategories": [
+        "Marketing",
+        "Data Science"
+      ],
+      "description": "<h3>Job Description:</h3><p>We are seeking an experienced <b>Senior Analyst – Financial Services Direct Mail Marketing Analytics</b> professional to join our dynamic team. </p><br><p>The ideal candidate will possess a strong quantitative background, and the ability to translate business problems into scalable analytical solutions. This individual will work closely with cross-functional and client teams. </p><br><h3>Key Responsibilities</h3><ul>\n<li>Design, build, and maintain predictive models for direct mail campaign response rates, conversion, and customer lifetime value</li>\n<li>Perform response analysis, ROI modeling, and attribution to measure campaign effectiveness and contribution to marketing mix</li>\n<li>Develop customer segmentation models to identify optimal audience segments for targeted mail campaigns</li>\n<li>Conduct A/B testing and multivariate analysis to optimize creative, messaging, offers, and targeting strategies</li>\n<li>Develop, implement, and maintain statistical and machine learning models using Python and SQL (Google BigQuery preferred)</li>\n<li>Build simulation and forecasting applications to model campaign performance scenarios and optimize mailing lists</li>\n<li>Create Tableau dashboards and automated reporting to track campaign metrics and KPIs</li>\n<li>Write efficient SQL queries and build data transformation pipelines to prepare customer and campaign data for analysis</li>\n<li>Ensure data quality, harmonization, and compliance across analytical …[TRUNCATED]",
+      "pubDate": 1791584784,
+      "expiryDate": 1796768784,
+      "applicationLink": "https://himalayas.app/companies/dentsu-international/jobs/senior-analyst-financial-services-direct-mail-marketing-analytics",
+      "guid": "https://himalayas.app/companies/dentsu-international/jobs/senior-analyst-financial-services-direct-mail-marketing-analytics"
+    },
+    {
+      "title": "Market Development Executive - Sales & New Business Development Manager",
+      "excerpt": "At MoneyGram, we're combining the strength of a trusted global brand with the agility of a tech-forward, growth driven culture.",
+      "companyName": "MoneyGram",
+      "companySlug": "moneygram",
+      "companyLogo": "https://cdn-images.himalayas.app/1fjci39fyzkgffh5pi1x1wwrotb8",
+      "employmentType": "Full Time",
+      "minSalary": 110000,
+      "maxSalary": 130000,
+      "salaryPeriod": "annual",
+      "seniority": [
+        "Senior",
+        "Manager"
+      ],
+      "currency": "USD",
+      "locationRestrictions": [
+        "United States"
+      ],
+      "timezoneRestrictions": [
+        -10,
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        14
+      ],
+      "categories": [
+        "Market-Development-Executive",
+        "Sales-Manager",
+        "Business-Development-Manager",
+        "New-Business-Development",
+        "Account-Manager",
+        "Market-Development-Manager",
+        "New-Business-Development-Executive"
+      ],
+      "parentCategories": [
+        "Sales"
+      ],
+      "description": "<p>At <a href=\"https://himalayas.app/companies/moneygram\">MoneyGram</a>, we're combining the strength of a trusted global brand with the agility of a tech-forward, growth driven culture. With 85+ years of experience and a presence in more than 200 countries and territories, we've built a foundation of stability and trust to help millions of people around the world send funds quickly, securely, and affordably. We're looking for bold thinkers, builders, technologists, and sellers who want real ownership of their work, thrive in collaborative environments, and are energized by solving complex challenges. Here, you'll have the opportunity to make a measurable impact - fast. If you're eager to shape the future of cross-border payments and financial services, join us as we transform how the world moves money.</p><p>The Market Development Executive plays a crucial role in developing and expanding our Agent Network and increases transaction volumes by identifying, recruiting, and managing agents operating in high-potential remittance corridors. This position requires a sharp business acumen, strong networking skills, and the ability to translate market opportunities into measurable growth.</p><h3>What you’ll do:</h3><ul>\n<li>Identify and sign new agents with proven potential in high-priority remittance corridors.</li>\n<li>Conduct market research to understand customer behaviors, remittance flows, and corridor dynamics within the independent retailers’ network.</li>\n<li>Build a strong…[TRUNCATED]",
+      "pubDate": 1791585573,
+      "expiryDate": 1796769572,
+      "applicationLink": "https://himalayas.app/companies/moneygram/jobs/market-development-executive-sales-new-business-development-manager",
+      "guid": "https://himalayas.app/companies/moneygram/jobs/market-development-executive-sales-new-business-development-manager"
+    }
+  ]
+}

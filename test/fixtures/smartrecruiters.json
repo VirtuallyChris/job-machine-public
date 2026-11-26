@@ -1,0 +1,295 @@
+{
+  "offset": 0,
+  "limit": 100,
+  "totalFound": 24,
+  "content": [
+    {
+      "id": "744000153836449",
+      "name": " Sr. Director, Marketing & Creative Operations",
+      "uuid": "83d7e047-37aa-476b-b051-24b73afd38b2",
+      "jobAdId": "425de255-230a-481c-9d73-9763552712fa",
+      "defaultJobAd": true,
+      "refNumber": "REF3135J",
+      "company": {
+        "identifier": "VuoriInc",
+        "name": "Vuori, Inc"
+      },
+      "releasedDate": "2026-10-06T18:17:21.021Z",
+      "location": {
+        "city": "Carlsbad",
+        "region": "CA",
+        "country": "us",
+        "address": "5600 Avenida Encinas",
+        "postalCode": "92008",
+        "remote": false,
+        "hybrid": false,
+        "latitude": "33.1264525",
+        "longitude": "-117.3268108",
+        "fullLocation": "Carlsbad, CA, United States"
+      },
+      "industry": {
+        "id": "apparel_and_fashion",
+        "label": "Apparel And Fashion"
+      },
+      "department": {
+        "id": "3918048",
+        "label": "HQ - Brand Marketing"
+      },
+      "function": {
+        "id": "marketing",
+        "label": "Marketing"
+      },
+      "typeOfEmployment": {
+        "id": "permanent",
+        "label": "Full-time"
+      },
+      "experienceLevel": {
+        "id": "director",
+        "label": "Director"
+      },
+      "customField": [
+        {
+          "fieldId": "63bc660efccbc156feb67ebb",
+          "fieldLabel": "City",
+          "valueId": "ce8f8735-d1cf-4ec8-81a4-19fb8e010118",
+          "valueLabel": "Carlsbad, CA"
+        },
+        {
+          "fieldId": "63bcb8b23b624e0f8c60aab8",
+          "fieldLabel": "Workplace Type",
+          "valueId": "34c75fac-dfcb-450c-a166-a31572ad5494",
+          "valueLabel": "Onsite"
+        },
+        {
+          "fieldId": "COUNTRY",
+          "fieldLabel": "Country/Region",
+          "valueId": "us",
+          "valueLabel": "United States"
+        },
+        {
+          "fieldId": "63852e61c68b5935bb4a3b99",
+          "fieldLabel": "Department",
+          "valueId": "3918048",
+          "valueLabel": "HQ - Brand Marketing"
+        },
+        {
+          "fieldId": "63852e61c68b5935bb4a3b98",
+          "fieldLabel": "Brands",
+          "valueId": "default",
+          "valueLabel": "Vuori, Inc"
+        },
+        {
+          "fieldId": "63dc50dd762aa81747c3aa64",
+          "fieldLabel": "Hiring Manager Title",
+          "valueLabel": "Chief Marketing Officer"
+        },
+        {
+          "fieldId": "63bcb91ba7ceb91bbe6a15c4",
+          "fieldLabel": "Hiring Manager Name",
+          "valueLabel": "Carey Collins Krug"
+        }
+      ],
+      "visibility": "PUBLIC",
+      "ref": "https://api.smartrecruiters.com/v1/companies/VuoriInc/postings/744000153836449",
+      "language": {
+        "code": "en",
+        "label": "English",
+        "labelNative": "English (US)"
+      }
+    },
+    {
+      "id": "744000153574849",
+      "name": "Manager, Product Marketing",
+      "uuid": "48705fee-fcb2-4a7a-9bcd-63e335b65f5b",
+      "jobAdId": "d2f1b020-a012-4f80-961d-04ab36bd6b5d",
+      "defaultJobAd": true,
+      "refNumber": "REF3136U",
+      "company": {
+        "identifier": "VuoriInc",
+        "name": "Vuori, Inc"
+      },
+      "releasedDate": "2026-10-05T17:29:38.770Z",
+      "location": {
+        "city": "Carlsbad",
+        "region": "CA",
+        "country": "us",
+        "address": "5600 Avenida Encinas",
+        "postalCode": "92008",
+        "remote": false,
+        "hybrid": false,
+        "latitude": "33.1264525",
+        "longitude": "-117.3268108",
+        "fullLocation": "Carlsbad, CA, United States"
+      },
+      "industry": {
+        "id": "apparel_and_fashion",
+        "label": "Apparel And Fashion"
+      },
+      "department": {
+        "id": "3918048",
+        "label": "HQ - Brand Marketing"
+      },
+      "function": {
+        "id": "marketing",
+        "label": "Marketing"
+      },
+      "typeOfEmployment": {
+        "id": "permanent",
+        "label": "Full-time"
+      },
+      "experienceLevel": {
+        "id": "mid_senior_level",
+        "label": "Mid-Senior Level"
+      },
+      "customField": [
+        {
+          "fieldId": "63bc660efccbc156feb67ebb",
+          "fieldLabel": "City",
+          "valueId": "ce8f8735-d1cf-4ec8-81a4-19fb8e010118",
+          "valueLabel": "Carlsbad, CA"
+        },
+        {
+          "fieldId": "63bcb8b23b624e0f8c60aab8",
+          "fieldLabel": "Workplace Type",
+          "valueId": "34c75fac-dfcb-450c-a166-a31572ad5494",
+          "valueLabel": "Onsite"
+        },
+        {
+          "fieldId": "COUNTRY",
+          "fieldLabel": "Country/Region",
+          "valueId": "us",
+          "valueLabel": "United States"
+        },
+        {
+          "fieldId": "63852e61c68b5935bb4a3b99",
+          "fieldLabel": "Department",
+          "valueId": "3918048",
+          "valueLabel": "HQ - Brand Marketing"
+        },
+        {
+          "fieldId": "63852e61c68b5935bb4a3b98",
+          "fieldLabel": "Brands",
+          "valueId": "default",
+          "valueLabel": "Vuori, Inc"
+        },
+        {
+          "fieldId": "63dc50dd762aa81747c3aa64",
+          "fieldLabel": "Hiring Manager Title",
+          "valueLabel": "Director, Product Marketing"
+        },
+        {
+          "fieldId": "63bcb91ba7ceb91bbe6a15c4",
+          "fieldLabel": "Hiring Manager Name",
+          "valueLabel": "Chris Nuelle"
+        }
+      ],
+      "visibility": "PUBLIC",
+      "ref": "https://api.smartrecruiters.com/v1/companies/VuoriInc/postings/744000153574849",
+      "creator": {
+        "name": "Tyana Perez"
+      },
+      "language": {
+        "code": "en",
+        "label": "English",
+        "labelNative": "English (US)"
+      }
+    },
+    {
+      "id": "744000154527909",
+      "name": "Product Analytics Manager",
+      "uuid": "f3f83967-8dc3-4ef3-936c-b733c99227e7",
+      "jobAdId": "e7d0d75c-bf76-4497-84ff-edcf71ebef1d",
+      "defaultJobAd": true,
+      "refNumber": "REF3149W",
+      "company": {
+        "identifier": "VuoriInc",
+        "name": "Vuori, Inc"
+      },
+      "releasedDate": "2026-10-08T20:58:39.908Z",
+      "location": {
+        "city": "Carlsbad",
+        "region": "CA",
+        "country": "us",
+        "address": "5600 Avenida Encinas",
+        "postalCode": "92008",
+        "remote": false,
+        "hybrid": false,
+        "latitude": "33.1264525",
+        "longitude": "-117.3268108",
+        "fullLocation": "Carlsbad, CA, United States"
+      },
+      "industry": {
+        "id": "apparel_and_fashion",
+        "label": "Apparel And Fashion"
+      },
+      "department": {
+        "id": "3918320",
+        "label": "HQ - Merchandising"
+      },
+      "function": {
+        "id": "other",
+        "label": "Other"
+      },
+      "typeOfEmployment": {
+        "id": "permanent",
+        "label": "Full-time"
+      },
+      "experienceLevel": {
+        "id": "mid_senior_level",
+        "label": "Mid-Senior Level"
+      },
+      "customField": [
+        {
+          "fieldId": "63bc660efccbc156feb67ebb",
+          "fieldLabel": "City",
+          "valueId": "ce8f8735-d1cf-4ec8-81a4-19fb8e010118",
+          "valueLabel": "Carlsbad, CA"
+        },
+        {
+          "fieldId": "63bcb8b23b624e0f8c60aab8",
+          "fieldLabel": "Workplace Type",
+          "valueId": "34c75fac-dfcb-450c-a166-a31572ad5494",
+          "valueLabel": "Onsite"
+        },
+        {
+          "fieldId": "COUNTRY",
+          "fieldLabel": "Country/Region",
+          "valueId": "us",
+          "valueLabel": "United States"
+        },
+        {
+          "fieldId": "63852e61c68b5935bb4a3b99",
+          "fieldLabel": "Department",
+          "valueId": "3918320",
+          "valueLabel": "HQ - Merchandising"
+        },
+        {
+          "fieldId": "63852e61c68b5935bb4a3b98",
+          "fieldLabel": "Brands",
+          "valueId": "default",
+          "valueLabel": "Vuori, Inc"
+        },
+        {
+          "fieldId": "63dc50dd762aa81747c3aa64",
+          "fieldLabel": "Hiring Manager Title",
+          "valueLabel": "Director, Product Analytics"
+        },
+        {
+          "fieldId": "63bcb91ba7ceb91bbe6a15c4",
+          "fieldLabel": "Hiring Manager Name",
+          "valueLabel": "Pablo Gaete"
+        }
+      ],
+      "visibility": "PUBLIC",
+      "ref": "https://api.smartrecruiters.com/v1/companies/VuoriInc/postings/744000154527909",
+      "creator": {
+        "name": "Tyana Perez"
+      },
+      "language": {
+        "code": "en",
+        "label": "English",
+        "labelNative": "English (US)"
+      }
+    }
+  ]
+}

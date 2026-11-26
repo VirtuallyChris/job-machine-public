@@ -1,0 +1,9 @@
+# Only what the Dockerfile copies goes into the build context.
+*
+!package.json
+!package-lock.json
+!.npmrc
+!tsconfig.json
+!src/
+!static/
+!config/

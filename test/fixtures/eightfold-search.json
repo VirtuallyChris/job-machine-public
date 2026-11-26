@@ -1,0 +1,143 @@
+{
+  "status": 200,
+  "error": {
+    "message": "",
+    "body": ""
+  },
+  "data": {
+    "positions": [
+      {
+        "id": 996477045317,
+        "displayJobId": "15460",
+        "name": "Communications Rep Sr - E3",
+        "locations": [
+          "Orlando, FL",
+          "Troy, AL",
+          "Ocala, FL"
+        ],
+        "standardizedLocations": [
+          "Orlando, FL, US",
+          "Troy, AL, US",
+          "Ocala, FL, US"
+        ],
+        "postedTs": 1790195033,
+        "solrScore": null,
+        "stars": 0,
+        "department": "MFC-Primary",
+        "creationTs": 1790188076,
+        "isHot": 0,
+        "workLocationOption": "hybrid",
+        "locationFlexibility": "not_flexible",
+        "atsJobId": "15460",
+        "positionUrl": "/careers/job/996477045317",
+        "efcustomTextCustteleworklocation": [
+          "Employee will Telework < 50%"
+        ],
+        "efcustomTextCustpayrange": [
+          "$72,500.00 - $134,600.00"
+        ],
+        "efcustomTextCustpreferredsalaryV2": [],
+        "efcustomTextLevelofexperience": [
+          "Experienced Professional"
+        ]
+      },
+      {
+        "id": 996477235364,
+        "displayJobId": "17872",
+        "name": "Communications Rep Stf - E4",
+        "locations": [
+          "Virtual One, NJ",
+          "Virtual Two, CT",
+          "Virtual Three, FL",
+          "Virtual One, MD",
+          "Virtual One, NY",
+          "Virtual Two, DC",
+          "Virtual One, VA"
+        ],
+        "standardizedLocations": [
+          "NJ,US",
+          "CT,US",
+          "FL,US",
+          "virtual one, md",
+          "New York, NY, US",
+          "Washington, DC, US",
+          "Fredericksburg, VA, US"
+        ],
+        "postedTs": 1792081614,
+        "solrScore": null,
+        "stars": 0,
+        "department": "RMS Core",
+        "creationTs": 1791292482,
+        "isHot": 0,
+        "workLocationOption": "remote_local",
+        "locationFlexibility": "not_flexible",
+        "atsJobId": "17872",
+        "positionUrl": "/careers/job/996477235364",
+        "efcustomTextCustteleworklocation": [
+          "Employee will Telework Full Time"
+        ],
+        "efcustomTextCustpayrange": [
+          "$100,200.00 - $186,200.00"
+        ],
+        "efcustomTextCustpreferredsalaryV2": [],
+        "efcustomTextLevelofexperience": [
+          "Experienced Professional"
+        ]
+      },
+      {
+        "id": 996477209869,
+        "displayJobId": "17500",
+        "name": "Visual Media Sr - E3",
+        "locations": [
+          "Orlando, FL"
+        ],
+        "standardizedLocations": [
+          "Orlando, FL, US"
+        ],
+        "postedTs": 1791415887,
+        "solrScore": null,
+        "stars": 0,
+        "department": "MFC-Primary",
+        "creationTs": 1791206114,
+        "isHot": 0,
+        "workLocationOption": "hybrid",
+        "locationFlexibility": "not_flexible",
+        "atsJobId": "17500",
+        "positionUrl": "/careers/job/996477209869",
+        "efcustomTextCustteleworklocation": [
+          "Employee will Telework >= 50%"
+        ],
+        "efcustomTextCustpayrange": [
+          "$72,500.00 - $134,600.00"
+        ],
+        "efcustomTextCustpreferredsalaryV2": [],
+        "efcustomTextLevelofexperience": [
+          "Experienced Professional"
+        ]
+      }
+    ],
+    "filterDef": {},
+    "count": 13,
+    "sortBy": "relevance",
+    "appliedFilters": {
+      "distance": [
+        "160"
+      ],
+      "includeRemote": [
+        "1"
+      ],
+      "includeRelocation": [
+        "0"
+      ]
+    },
+    "savedSearchMetadata": {
+      "savedSearchParamsHash": null,
+      "isSavedSearchActive": false
+    },
+    "resultsMetaData": {
+      "usedFuzzSearch": false,
+      "mocTitle": null
+    }
+  },
+  "metadata": null
+}

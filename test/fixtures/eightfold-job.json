@@ -1,0 +1,207 @@
+{
+  "status": 200,
+  "error": {
+    "message": "",
+    "body": ""
+  },
+  "data": {
+    "id": 996477209869,
+    "displayJobId": "17500",
+    "name": "Visual Media Sr - E3",
+    "locations": [
+      "Orlando, FL"
+    ],
+    "standardizedLocations": [
+      "Orlando, FL, US"
+    ],
+    "postedTs": 1791415887,
+    "stars": 0,
+    "department": "MFC-Primary",
+    "creationTs": 1791206114,
+    "jobDescription": "<div><div style=\"padding: 10px 0px;border: 1px solid transparent;\"><div style=\"font-size:16px;word-wrap: break-word;\"><h2 style=\"font-size: 1em; margin: 0px\">Standard Job Description</h2>\r</div><div><p>You will be the Visual Media Senior for the Media Production Team. Our team is responsible for creating cinematic-quality, documentary-style marketing and promotional films and videos.</p><p><strong>What You Will Be Doing</strong><br>As the Visual Media Senior you will be responsible for shaping visual storytelling that engages audiences across multiple platforms.</p><p>Your responsibilities will include, but are not limited to:</p><ul style=\"list-style-type: disc;\"><li>Conceptualize and storyboard visual narratives aligned with brand strategy.</li><li>Capture high-quality video and photographic content on location and in studio.</li><li>Edit and produce polished, cinematic videos for marketing and promotional use.</li><li>Collaborate with cross‑functional teams to ensure cohesive storytelling.</li><li>Manage media assets and maintain consistency across all deliverables.</li></ul><p><strong>Why Join Us</strong><br>The ideal candidate is a collaborative, strategic storyteller with a passion for visual communication and a proven track record of delivering high‑impact media. This role offers the opportunity to lead creative projects, work with cutting‑edge technology, and make a tangible impact on our brand narrative.</p><p>We are committed to supporting your work‑life balance and…[TRUNCATED]",
+    "location": "Orlando, FL",
+    "isHot": 0,
+    "workLocationOption": "hybrid",
+    "locationFlexibility": "not_flexible",
+    "atsJobId": "17500",
+    "positionUrl": "/careers/job/996477209869",
+    "publicUrl": "https://lockheedmartin.eightfold.ai/careers/job/996477209869",
+    "efcustomTextFinalclearancefortherole": [
+      "Secret"
+    ],
+    "efcustomTextCustshift": [
+      "1"
+    ],
+    "efcustomTextTypeofjob": null,
+    "efcustomTextCustrelocation": [
+      "Possible"
+    ],
+    "efcustomTextLevelofexperience": [
+      "Experienced Professional"
+    ],
+    "efcustomTextCustclearancepriortostart": [
+      "None"
+    ],
+    "efcustomTextCustteleworklocation": [
+      "Employee will Telework >= 50%"
+    ],
+    "efcustomTextCareerarea": [
+      "Communications"
+    ],
+    "efcustomTextFtptcasual": [
+      "FullTime"
+    ],
+    "efcustomTextCustombusinessObj": [
+      "Missiles and Fire Control"
+    ],
+    "efcustomTextSkilldomain": [],
+    "efcustomTextCustpayrange": [
+      "$72,500.00 - $134,600.00"
+    ],
+    "efcustomTextCustpreferredsalaryV2": [],
+    "jdHighlight": [],
+    "positionExtraDetails": {
+      "videos": [
+        {
+          "url": "https://www.youtube.com/embed/5ouGOLYnYGM",
+          "title": "About Lockheed Martin",
+          "description": "Get to know Lockheed Martin. Who we are, what we do, and the mission that drives us. From advanced aircraft to deep space exploration, this quick vide..."
+        },
+        {
+          "url": "https://www.youtube.com/embed/rFEzbJ-w4JE",
+          "title": "Why Lockheed Martin",
+          "description": "Why Lockheed Martin? Because it is where the best are built. Hear from employees across the company as they share what drives them. Innovative work, r..."
+        },
+        {
+          "url": "https://www.youtube.com/embed/RuaWhbEFqUE",
+          "title": "Built to Grow",
+          "description": "Your growth is part of the plan. From continuing education to internal mobility, see how we support employees in building skills, advancing their care..."
+        }
+      ],
+      "blogs": [
+        {
+          "url": "https://www.lockheedmartin.com/en-us/careers/life-at-lm/2026/submarines_satellites_and_everything_in_between.html",
+          "title": "Submarines, Satellites and Everything in Between",
+          "description": "How one engineer's career has created technology used from the ocean floor to orbit and now, AI for mission operations",
+          "image": "https://www.lockheedmartin.com/content/dam/lockheed-martin/careers/life-at-lm/2026/dan-lordan/dan-01.jpg"
+        },
+        {
+          "url": "https://www.lockheedmartin.com/en-us/careers/life-at-lm/2026/the-habit-of-asking.html",
+          "title": "The Habit of Asking",
+          "description": "How one program manager's curiosity led her from a childhood mystery to Lockheed Martin's AI Fight Club, and toward helping others see what's possible.",
+          "image": "https://www.lockheedmartin.com/content/dam/lockheed-martin/careers/life-at-lm/2026/aura-roy/aura_03.jpg"
+        },
+        {
+          "url": "https://www.lockheedmartin.com/en-us/careers/life-at-lm/2026/built-on-what-if-the-engineer-driving-the-next-gen-training-system.html",
+          "title": "Built on ‘What‑If’: The Engineer Driving the Next‑Gen Training System",
+          "description": "Finding a career focused on innovation and purpose",
+          "image": "https://www.lockheedmartin.com/content/dam/lockheed-martin/careers/life-at-lm/2026/javier/AMAZE-04.23.jpg"
+        },
+        {
+          "url": "https://www.lockheedmartin.com/en-us/careers/life-at-lm/2026/who-gets-to-do-that.html",
+          "title": "Who Gets to Do That?",
+          "description": "Finding a career focused on innovation and purpose",
+          "image": "https://www.lockheedmartin.com/content/dam/lockheed-martin/careers/life-at-lm/2026/irene/irene-04.jpg"
+        },
+        {
+          "url": "https://www.lockheedmartin.com/en-us/careers/life-at-lm/2026/disrupt-yourself.html",
+          "title": "Disrupt Yourself Before Someone Else Does",
+          "description": "From an early-career layoff that began a startup to building the synthetic Earth where AI systems train before they deploy.",
+          "image": "https://www.lockheedmartin.com/content/dam/lockheed-martin/careers/life-at-lm/2026/adam/aifc-panel_expo-stage_v2.jpg"
+        },
+        {
+          "url": "https://www.lockheedmartin.com/en-us/careers/life-at-lm/2026/ai-factory.html",
+          "title": "From the Presidential Helicopter to the AI Factory",
+          "description": "How an engineer turned AI leader is shaping the next generation of trusted artificial intelligence solutions for warfighters and commercial collaborators.",
+          "image": "https://www.lockheedmartin.com/content/dam/lockheed-martin/careers/life-at-lm/2026/greg-forrest/4I3A4543.JPG"
+        },
+        {
+          "url": "https://www.lockheedmartin.com/en-us/careers/life-at-lm/2026/honor-the-fallen.html",
+          "title": "In Honor of the Fallen, We Continue the Mission",
+          "description": "Honoring the fallen and continuing the mission through the story of Army veteran and Lockheed Martin leader, Jared.",
+          "image": "https://www.lockheedmartin.com/content/dam/lockheed-martin/careers/life-at-lm/2026/military-appreciation-month/face-the-fight/military%202.jpg"
+        },
+        {
+          "url": "https://www.lockheedmartin.com/en-us/careers/life-at-lm/2026/built-for-deep-space.html",
+          "title": "Built for Deep Space",
+          "description": "Meet the team Behind NASA’s Orion Spacecraft , built by Lockheed Martin, who helped make history during the Artemis II mission.",
+          "image": "https://www.lockheedmartin.com/content/dam/lockheed-martin/careers/life-at-lm/2026/orion-engineers/Mario%20Cacciola%202.jpg"
+        },
+        {
+          "url": "https://www.lockheedmartin.com/en-us/careers/life-at-lm/2026/built-to-serve.html",
+          "title": "Built to Serve: A Gen Z Engineer’s Multi-Faceted Commitment",
+          "description": "Built to Serve: A Gen Z Engineer’s Multi-Faceted Commitment",
+          "image": "https://www.lockheedmartin.com/content/dam/lockheed-martin/careers/life-at-lm/2026/military-appreciation-month/built-to-serve/nimai2.jpg"
+        },
+        {
+          "url": "https://www.lockheedmartin.com/en-us/careers/life-at-lm/2026/day-one-is-mission-day.html",
+          "title": "Day One Is Mission Day",
+          "description": "Hands-on learning. Real responsibility. Careers built through work that matters from day one.",
+          "image": "https://www.lockheedmartin.com/content/dam/lockheed-martin/careers/life-at-lm/2025/building-bright-futures/AMTAP-13%20(1).jpg"
+        }
+      ],
+      "perks": [
+        {
+          "title": "HEALTHCARE",
+          "description": "Medical, Dental and Vision coverage is available for employees who opt-in.",
+          "image": null,
+          "imageAlt": null,
+          "icon": "mdiCardsHeartOutline",
+          "isFavicon": null
+        },
+        {
+          "title": "401(K)/RETIREMENT PLANS",
+          "description": "Our 401(k) plan features generous matching and company contributions.",
+          "image": null,
+          "imageAlt": null,
+          "icon": "mdiPiggyBankOutline",
+          "isFavicon": null
+        },
+        {
+          "title": "PROFESSIONAL DEVELOPMENT",
+          "description": "We support our employees through mentoring, internal & external educational programs, networking, skills enhancement and career-building programs, funding for cyber certifications.",
+          "image": null,
+          "imageAlt": null,
+          "icon": "mdiLaptop",
+          "isFavicon": null
+        },
+        {
+          "title": "MATERNITY AND PATERNITY LEAVE",
+          "description": "Our generous parental leave policies support your journey into parenthood. When you return to work, our facilities offer mother's rooms to support your transition and work/life balance.",
+          "image": null,
+          "imageAlt": null,
+          "icon": "mdiAccountGroupOutline",
+          "isFavicon": null
+        },
+        {
+          "title": "PAID TIME OFF",
+          "description": "We offer PTO, paid holidays and paid time off for jury duty and military obligations.",
+          "image": null,
+          "imageAlt": null,
+          "icon": "mdiCalendar",
+          "isFavicon": null
+        },
+        {
+          "title": "FLEX-TIME",
+          "description": "Depending on the position, we offer flexible work schedules.",
+          "image": null,
+          "imageAlt": null,
+          "icon": "mdiClock",
+          "isFavicon": null
+        }
+      ],
+      "pymww": {
+        "people": [],
+        "count": 0
+      },
+      "customContent": []
+    },
+    "positionUserActions": {
+      "isSaved": false,
+      "applyAction": {
+        "status": "allowed"
+      }
+    }
+  },
+  "metadata": null
+}

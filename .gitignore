@@ -1,0 +1,21 @@
+# Everything the app writes: database, logs, settings (password hash, API keys),
+# and your applications (resumes and cover letters).
+job-data/
+
+# Personal: person.json, the accomplishments bank, application answers
+# (address, self-ID) and portfolio. It stays with you (mounted into the
+# container), never in git. profile.example/ shows the shape.
+profile/
+
+# Your own machine's settings: where the profile folder is (for tools/tailor),
+# and your personal notes for Claude.
+.job-machine.local.json
+CLAUDE.local.md
+
+# Build output
+node_modules/
+dist/
+tools/tailor/node_modules/
+__pycache__/
+
+.claude/

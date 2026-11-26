@@ -1,0 +1,737 @@
+{
+  "_about": "How jobs are found and scored. This is a STARTER: it's set up for a senior marketing / brand / social / content role in two example metros. Make it yours: your regions (cities and state), the roles and levels you want, industries and companies you love or want to avoid. The app re-reads this file at every scan (or Settings -> Rescore jobs). Points add up to a 0-100 score; every job shows its breakdown. Terms match whole words, case-insensitive.",
+  "regions": {
+    "sfbay": {
+      "label": "San Francisco Bay Area",
+      "button": "Bay Area",
+      "state": [
+        "ca",
+        "california"
+      ],
+      "cities": [
+        "san francisco",
+        "oakland",
+        "berkeley",
+        "emeryville",
+        "san mateo",
+        "redwood city",
+        "palo alto",
+        "menlo park",
+        "mountain view",
+        "sunnyvale",
+        "santa clara",
+        "san jose",
+        "cupertino",
+        "south san francisco",
+        "burlingame",
+        "fremont"
+      ],
+      "aliases": [
+        "bay area",
+        "sf bay area",
+        "silicon valley"
+      ],
+      "ambiguous": [
+        "fremont",
+        "burlingame"
+      ]
+    },
+    "nyc": {
+      "label": "New York City",
+      "button": "NYC",
+      "state": [
+        "ny",
+        "new york"
+      ],
+      "cities": [
+        "new york",
+        "new york city",
+        "manhattan",
+        "brooklyn",
+        "queens",
+        "long island city",
+        "bronx"
+      ],
+      "aliases": [
+        "nyc",
+        "new york city"
+      ],
+      "ambiguous": [
+        "manhattan",
+        "queens"
+      ]
+    }
+  },
+  "remote": {
+    "us_ok": [
+      "us",
+      "u.s.",
+      "usa",
+      "united states",
+      "north america",
+      "americas",
+      "anywhere",
+      "worldwide",
+      "global"
+    ],
+    "not_us": [
+      "uk",
+      "united kingdom",
+      "england",
+      "london",
+      "europe",
+      "emea",
+      "apac",
+      "asia",
+      "canada",
+      "toronto",
+      "vancouver",
+      "india",
+      "germany",
+      "berlin",
+      "france",
+      "spain",
+      "netherlands",
+      "ireland",
+      "poland",
+      "latam",
+      "latin america",
+      "brazil",
+      "mexico",
+      "argentina",
+      "colombia",
+      "australia",
+      "new zealand",
+      "philippines",
+      "singapore",
+      "japan",
+      "israel",
+      "south africa",
+      "nigeria",
+      "pakistan",
+      "nordics",
+      "deu",
+      "dach",
+      "benelux",
+      "anz",
+      "uk&i",
+      "uki",
+      "korea",
+      "china",
+      "taiwan",
+      "sweden",
+      "stockholm",
+      "norway",
+      "denmark",
+      "finland",
+      "italy",
+      "portugal",
+      "switzerland",
+      "austria",
+      "belgium",
+      "czech",
+      "romania",
+      "ukraine",
+      "uae",
+      "dubai",
+      "hong kong",
+      "vietnam",
+      "indonesia",
+      "malaysia",
+      "thailand",
+      "chile",
+      "peru"
+    ]
+  },
+  "location_points": {
+    "local": 12,
+    "remote": 2
+  },
+  "roles": [
+    {
+      "label": "Marketing leadership",
+      "terms": [
+        "cmo",
+        "chief marketing officer",
+        "chief brand officer",
+        "head of marketing",
+        "vp of marketing",
+        "vp marketing"
+      ],
+      "points": 30
+    },
+    {
+      "label": "Social media",
+      "terms": [
+        "social media",
+        "social"
+      ],
+      "points": 30
+    },
+    {
+      "label": "Marketing",
+      "terms": [
+        "marketing"
+      ],
+      "points": 28
+    },
+    {
+      "label": "Brand",
+      "terms": [
+        "brand",
+        "branding"
+      ],
+      "points": 28
+    },
+    {
+      "label": "Content & video",
+      "terms": [
+        "content",
+        "video",
+        "multimedia",
+        "storytelling",
+        "editorial",
+        "youtube"
+      ],
+      "points": 26
+    },
+    {
+      "label": "Creator & influencer",
+      "terms": [
+        "creator",
+        "creators",
+        "influencer",
+        "influencers"
+      ],
+      "points": 24
+    },
+    {
+      "label": "Community",
+      "terms": [
+        "community"
+      ],
+      "points": 20
+    },
+    {
+      "label": "Communications",
+      "terms": [
+        "communications",
+        "public relations",
+        "media relations",
+        "corporate affairs",
+        "pr",
+        "public affairs"
+      ],
+      "points": 18
+    },
+    {
+      "label": "Creative",
+      "terms": [
+        "creative"
+      ],
+      "points": 16
+    },
+    {
+      "label": "Growth",
+      "terms": [
+        "growth marketing",
+        "head of growth",
+        "director of growth",
+        "vp of growth",
+        "vp, growth"
+      ],
+      "points": 14
+    }
+  ],
+  "seniority": [
+    {
+      "label": "Head of",
+      "terms": [
+        "head of",
+        "head"
+      ],
+      "points": 28
+    },
+    {
+      "label": "Director",
+      "terms": [
+        "director"
+      ],
+      "points": 24
+    },
+    {
+      "label": "VP",
+      "terms": [
+        "vp",
+        "vice president",
+        "svp",
+        "evp"
+      ],
+      "points": 22
+    },
+    {
+      "label": "CMO",
+      "terms": [
+        "cmo",
+        "chief marketing officer",
+        "chief brand officer"
+      ],
+      "points": 30
+    },
+    {
+      "label": "Senior manager",
+      "terms": [
+        "senior manager",
+        "sr. manager",
+        "sr manager",
+        "senior marketing manager",
+        "sr. marketing manager"
+      ],
+      "points": 18
+    },
+    {
+      "label": "Lead",
+      "terms": [
+        "lead",
+        "principal"
+      ],
+      "points": 12
+    },
+    {
+      "label": "Manager",
+      "terms": [
+        "manager"
+      ],
+      "points": 10
+    }
+  ],
+  "title_penalties": [
+    {
+      "label": "Junior title",
+      "terms": [
+        "coordinator",
+        "assistant",
+        "intern",
+        "internship",
+        "associate",
+        "specialist",
+        "representative",
+        "analyst",
+        "apprentice",
+        "entry level",
+        "junior",
+        "jr",
+        "jr."
+      ],
+      "unless": [
+        "associate director",
+        "associate vice president",
+        "assistant vice president"
+      ],
+      "points": -30
+    },
+    {
+      "label": "Narrow channel role",
+      "terms": [
+        "marketing operations",
+        "email marketing",
+        "seo",
+        "sem",
+        "performance marketing",
+        "paid search",
+        "trade marketing",
+        "field marketing",
+        "marketing analytics",
+        "lifecycle",
+        "crm",
+        "shopper marketing",
+        "events marketing",
+        "channel marketing",
+        "partner marketing",
+        "marketing automation",
+        "technical marketing",
+        "revenue marketing",
+        "alliance marketing",
+        "account based marketing",
+        "abm",
+        "demand generation",
+        "talent brand",
+        "employer brand",
+        "b2b marketing",
+        "marketing technology",
+        "martech",
+        "paid growth",
+        "paid social",
+        "performance"
+      ],
+      "points": -10
+    },
+    {
+      "label": "Example: a field you'd rather skip",
+      "terms": [
+        "mortgage",
+        "insurance"
+      ],
+      "points": -30
+    }
+  ],
+  "title_exclude": [
+    "sales representative",
+    "account executive",
+    "account manager",
+    "engineer",
+    "engineering",
+    "developer",
+    "nurse",
+    "physician",
+    "technician",
+    "repair tech",
+    "driver",
+    "recruiter",
+    "recruiting",
+    "accountant",
+    "teacher",
+    "social worker",
+    "social services",
+    "attorney",
+    "paralegal",
+    "cashier",
+    "store manager",
+    "warehouse",
+    "mechanic",
+    "pharmacist",
+    "therapist",
+    "tutor",
+    "bartender",
+    "cook",
+    "housekeeping",
+    "security officer",
+    "lifeguard",
+    "merchandiser",
+    "data scientist",
+    "scientist",
+    "buyer",
+    "planner",
+    "graphic designer",
+    "copywriter",
+    "photographer",
+    "videographer",
+    "editor",
+    "producer",
+    "animator",
+    "researcher",
+    "compliance",
+    "volunteer",
+    "product manager",
+    "program manager",
+    "project manager",
+    "sales manager",
+    "legal",
+    "finance",
+    "partnerships manager",
+    "designer",
+    "part time",
+    "part-time",
+    "ambassador",
+    "brand ambassador",
+    "seasonal",
+    "temporary",
+    "english to",
+    "translation",
+    "translator",
+    "localization",
+    "executive assistant",
+    "art director",
+    "design lead",
+    "brand designer",
+    "brand design lead",
+    "internship",
+    "intern",
+    "counsel",
+    "regulatory",
+    "policy",
+    "product owner",
+    "business development",
+    "svp sales",
+    "vp sales",
+    "vp of sales",
+    "brand sales",
+    "brand education",
+    "account lead",
+    "account director",
+    "account supervisor",
+    "account marketing",
+    "channel marketing",
+    "trade marketing",
+    "shopper marketing",
+    "dealer marketing",
+    "merchandising",
+    "analyst",
+    "data science",
+    "technical marketing",
+    "head of operations",
+    "safety",
+    "data center",
+    "data centers",
+    "support specialist",
+    "content reviewer",
+    "content moderator",
+    "ai trainer",
+    "annotation",
+    "admin",
+    "administrator",
+    "administrative",
+    "marketing agent",
+    "in house marketing",
+    "rep",
+    "ceo",
+    "co-founder",
+    "cofounder",
+    "adjunct",
+    "faculty",
+    "professor",
+    "talent community",
+    "fluent in",
+    "bilingual",
+    "marketing analytics"
+  ],
+  "title_exclude_allow": [
+    "creator program manager",
+    "creator programs manager",
+    "influencer program manager"
+  ],
+  "keywords": [
+    {
+      "label": "Video & creators",
+      "terms": [
+        "youtube",
+        "tiktok",
+        "creator",
+        "creators",
+        "influencer",
+        "influencers",
+        "short-form",
+        "livestream",
+        "livestreams"
+      ],
+      "points": 6
+    },
+    {
+      "label": "Startup & early stage",
+      "terms": [
+        "startup",
+        "start-up",
+        "series a",
+        "series b",
+        "series c",
+        "venture-backed",
+        "pre-ipo",
+        "early-stage",
+        "early stage",
+        "seed-stage",
+        "founding",
+        "first marketing hire",
+        "first marketer",
+        "y combinator",
+        "yc-backed",
+        "vc-backed",
+        "seed round",
+        "series d"
+      ],
+      "points": 10
+    },
+    {
+      "label": "Community & launches",
+      "terms": [
+        "community",
+        "crowdfunding",
+        "fans",
+        "enthusiasts",
+        "product launch",
+        "product launches",
+        "launches"
+      ],
+      "points": 4
+    },
+    {
+      "label": "Tech & AI",
+      "terms": [
+        "ai",
+        "artificial intelligence",
+        "machine learning",
+        "technology company",
+        "tech company"
+      ],
+      "points": 3
+    }
+  ],
+  "keyword_cap": 30,
+  "negative_keywords": [
+    {
+      "label": "Off-target industry",
+      "terms": [
+        "insurance company",
+        "insurance carrier",
+        "insurtech",
+        "mortgage",
+        "mortgage lender",
+        "banking",
+        "bank",
+        "real estate brokerage",
+        "law firm",
+        "senior living",
+        "staffing agency",
+        "insurance solutions",
+        "benefits broker",
+        "employee benefits"
+      ],
+      "points": -10,
+      "min_hits": 2
+    }
+  ],
+  "company_penalties": [
+    {
+      "label": "Example: companies to sink",
+      "terms": [
+        "example corp"
+      ],
+      "points": -40
+    }
+  ],
+  "salary": {
+    "bonus_above": 180000,
+    "bonus": 5
+  },
+  "freshness": {
+    "within_3_days": 5,
+    "within_14_days": 2,
+    "older_than_45_days": -5
+  },
+  "learning": {
+    "company_step": 6,
+    "company_cap": 12,
+    "token_step": 2,
+    "token_cap": 10
+  },
+  "min_score": 30,
+  "max_age_days": 60,
+  "alerts": {
+    "min_score": 85,
+    "max_age_hours": 48,
+    "max_per_scan": 5
+  },
+  "quick_scan": {
+    "every_minutes": 60,
+    "from_hour": 5,
+    "to_hour": 23
+  },
+  "searches": {
+    "workday_search_terms": [
+      "marketing",
+      "social media",
+      "brand",
+      "content",
+      "communications",
+      "creative"
+    ],
+    "themuse": {
+      "_note": "Categories and levels must match The Muse exactly ('management' is lowercase). Every location query also returns remote jobs.",
+      "categories": [
+        "Advertising and Marketing",
+        "Media, PR, and Communications"
+      ],
+      "levels": [
+        "Senior Level",
+        "management"
+      ],
+      "locations": [
+        "San Francisco, CA",
+        "New York, NY",
+        "Flexible / Remote"
+      ],
+      "pages": 10
+    },
+    "remotive": {
+      "_note": "Remotive ignores search parameters and returns its ~20 newest jobs; one call a day."
+    },
+    "himalayas": {
+      "queries": [
+        "head of marketing",
+        "marketing director",
+        "social media",
+        "brand",
+        "content",
+        "product marketing",
+        "communications"
+      ],
+      "seniority": "Manager,Director,Executive",
+      "pages": 2
+    },
+    "adzuna": {
+      "what": [
+        "head of marketing",
+        "marketing director",
+        "director of marketing",
+        "social media director",
+        "social media manager",
+        "brand manager",
+        "content director",
+        "head of content",
+        "head of social"
+      ],
+      "_where_note": "[place, radius in km]",
+      "where": [
+        [
+          "San Francisco, California",
+          50
+        ],
+        [
+          "New York, New York",
+          30
+        ]
+      ],
+      "max_days_old": 30
+    }
+  },
+  "company_boosts": [
+    {
+      "label": "Example: dream companies",
+      "terms": [
+        "example inc",
+        "acme robotics"
+      ],
+      "points": 20,
+      "_note": "Whole words of the company name. Add \"unless\": [...] for names that also match other companies."
+    }
+  ],
+  "description_exclude": [
+    "15+ years of",
+    "15+ years in",
+    "15 years of experience",
+    "20+ years of",
+    "20 years of experience",
+    "top secret clearance",
+    "top secret security clearance",
+    "ts/sci",
+    "active security clearance",
+    "active secret clearance",
+    "unpaid position",
+    "unpaid role",
+    "unpaid volunteer",
+    "unpaid internship",
+    "this role is unpaid",
+    "position is unpaid",
+    "volunteer position",
+    "volunteer role",
+    "volunteer opportunity",
+    "volunteer-run",
+    "volunteer basis",
+    "equity-only",
+    "equity only position",
+    "equity only role",
+    "commission-only",
+    "commission only",
+    "no base salary",
+    "not a paid position"
+  ]
+}

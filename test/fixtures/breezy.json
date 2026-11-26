@@ -1,0 +1,120 @@
+[
+  {
+    "id": "49163f07077a",
+    "friendly_id": "49163f07077a-sr-agency-partnership-manager",
+    "name": "Sr Agency Partnership Manager",
+    "url": "https://statusphere.breezy.hr/p/49163f07077a-sr-agency-partnership-manager",
+    "published_date": "2026-10-09T17:49:53.890Z",
+    "type": {
+      "id": "fullTime",
+      "name": "Full-Time"
+    },
+    "location": {
+      "country": {
+        "name": "United States",
+        "id": "US"
+      },
+      "state": {
+        "id": "FL",
+        "name": "Florida"
+      },
+      "city": "Orlando",
+      "primary": true,
+      "is_remote": true,
+      "remote_details": {
+        "value": "remote-location",
+        "label": "Fully remote, within chosen location(s)"
+      },
+      "name": "Orlando, FL",
+      "id": "64b35d7b2f1c"
+    },
+    "department": null,
+    "salary": "$228,000 – $280,000 / year",
+    "company": {
+      "name": "Statusphere Inc",
+      "logo_url": null,
+      "friendly_id": "statusphere",
+      "isMultipleLocationsEnabled": false
+    },
+    "locations": [
+      {
+        "country": {
+          "name": "United States",
+          "id": "US"
+        },
+        "state": {
+          "id": "FL",
+          "name": "Florida"
+        },
+        "city": "Orlando",
+        "primary": true,
+        "is_remote": true,
+        "remote_details": {
+          "value": "remote-location",
+          "label": "Fully remote, within chosen location(s)"
+        },
+        "name": "Orlando, FL",
+        "id": "64b35d7b2f1c"
+      }
+    ]
+  },
+  {
+    "id": "066b362c20f1",
+    "friendly_id": "066b362c20f1-sr-brand-partnership-manager",
+    "name": "Sr Brand Partnership Manager",
+    "url": "https://statusphere.breezy.hr/p/066b362c20f1-sr-brand-partnership-manager",
+    "published_date": "2026-10-09T17:49:17.512Z",
+    "type": {
+      "id": "fullTime",
+      "name": "Full-Time"
+    },
+    "location": {
+      "country": {
+        "name": "United States",
+        "id": "US"
+      },
+      "state": {
+        "id": "FL",
+        "name": "Florida"
+      },
+      "city": "Orlando",
+      "primary": true,
+      "is_remote": true,
+      "remote_details": {
+        "value": "remote-location",
+        "label": "Fully remote, within chosen location(s)"
+      },
+      "name": "Orlando, FL",
+      "id": "1cbe386e8355"
+    },
+    "department": null,
+    "salary": "$228 – $280 / year",
+    "company": {
+      "name": "Statusphere Inc",
+      "logo_url": null,
+      "friendly_id": "statusphere",
+      "isMultipleLocationsEnabled": false
+    },
+    "locations": [
+      {
+        "country": {
+          "name": "United States",
+          "id": "US"
+        },
+        "state": {
+          "id": "FL",
+          "name": "Florida"
+        },
+        "city": "Orlando",
+        "primary": true,
+        "is_remote": true,
+        "remote_details": {
+          "value": "remote-location",
+          "label": "Fully remote, within chosen location(s)"
+        },
+        "name": "Orlando, FL",
+        "id": "1cbe386e8355"
+      }
+    ]
+  }
+]

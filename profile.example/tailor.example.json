@@ -1,0 +1,36 @@
+{
+  "_about": "The shape of an application folder's tailor.json (job-data/applications/<folder>/tailor.json). Claude writes one per job from your accomplishments bank; tools/tailor/build.py turns it into the resume, cover letter and Word backup.",
+  "job": {
+    "jobId": "greenhouse:acme:123 (the app's id, if the job came from the app)",
+    "company": "Acme",
+    "title": "Head of Brand",
+    "url": "https://boards.greenhouse.io/acme/jobs/123",
+    "location": "San Francisco, CA",
+    "region": "sfbay",
+    "status": "ready"
+  },
+  "resume": {
+    "location": "San Francisco, CA",
+    "headline": "Brand & Content Leader",
+    "stats": [["2M+", "followers grown across channels"], ["40%", "lift in sign-ups from launch content"], ["12", "launches led end to end"], ["8", "person team built and led"]],
+    "summary": "Two or three plain sentences: who you are and what you've done, for this job.",
+    "jobs": [
+      {
+        "company": "Current Company",
+        "about": "what the company does, in a few words",
+        "title": "Current Title · Previous Title",
+        "dates": "2022 – Present",
+        "bullets": ["One idea per bullet, with its number.", "Another accomplishment from the bank."]
+      }
+    ],
+    "toolkit": [["Content", "Premiere Pro, Figma, Canva"], ["Analytics", "Google Analytics, YouTube Studio"]],
+    "education": { "school": "Example University", "degree": "B.A. Communications", "detail": "Certifications or honors" }
+  },
+  "letter": {
+    "role": "Head of Brand",
+    "greeting": "Dear Acme team,",
+    "paras": ["Why this job, and the one thing that makes you a fit.", "A proof point from the bank, with a [link](https://example.com).", "Close on the role and the team."]
+  },
+  "keywords": ["brand strategy", "content", "cross-functional", "storytelling"],
+  "portfolio": { "order": [] }
+}

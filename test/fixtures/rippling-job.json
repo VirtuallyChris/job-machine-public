@@ -1,0 +1,110 @@
+{
+  "uuid": "70c5205e-8ea6-47a2-a346-0146f032cb6d",
+  "name": "Associate Director - Global Partner Marketing – Hyperscaler ",
+  "description": {
+    "company": "<div><body><p style='font-family:\"Basel Grotesk\",Arial,sans-serif;font-size:11pt;font-weight:400;line-height:1.6;letter-spacing:0.25px;margin:12pt 0px;padding:0px;'><span style=\"white-space:pre-wrap;\">Kore.ai is a globally recognised leader in the conversational and generative AI space, helping enterprises deliver extraordinary experiences for their customers, employees, and contact centre agents. Our goal is to empower businesses with effective, simple and responsible AI solutions that create engaging interactions across sectors, serving over 100M consumers and 500,000+ employees worldwide. With billions of interactions automated using our AI-powered technology, we have saved over $500M for these companies.</span></p><p style='font-family:\"Basel Grotesk\",Arial,sans-serif;font-size:11pt;font-weight:400;line-height:1.6;letter-spacing:0.25px;margin:12pt 0px;padding:0px;'><span style=\"white-space:pre-wrap;\">Kore.ai is one of the fastest-growing AI companies globally, recognised as a leader by leading technology and industry analysts like Gartner, Forrester, IDC, ISG, and Everest. Founded in 2014 by serial successful entrepreneur Raj Koneru, Kore.ai supports customers globally across offices in Orlando, Hyderabad, New York, London, Germany, Dubai, Frankfurt, Tokyo and Seoul.</span></p></body></div>",
+    "role": "<div><body><h2 style='font-family:\"Basel Grotesk\",Arial,sans-serif;line-height:1.6;font-size:29pt;font-weight:600;letter-spacing:0.5px;margin-top:18px;margin-bottom:4px;padding-left:0px;'><b><strong style=\"font-size:17pt;white-space:pre-wrap;\">Position Overview</strong></b></h2><p style='font-family:\"Basel Grotesk\",Arial,sans-serif;font-size:11pt;font-weight:400;line-height:1.6;letter-spacing:0.25px;margin:12pt 0px;padding:0px;'><span style=\"white-space:pre-wrap;\">We are seeking a strategic, results-driven, and highly collaborative </span><b><strong style=\"white-space:pre-wrap;\">Associate Director, Global Partner Marketing – Hyperscaler</strong></b><span style=\"white-space:pre-wrap;\"> to lead the development and execution of joint go-to-market strategies with Amazon Web Services (AWS).</span></p><p style='font-family:\"Basel Grotesk\",Arial,sans-serif;font-size:11pt;font-weight:400;line-height:1.6;letter-spacing:0.25px;margin:12pt 0px;padding:0px;'><span style=\"white-space:pre-wrap;\">This role is critical to accelerating Kore.ai’s growth through the AWS ecosystem by building joint marketing plans, driving co-sell and co-marketing motions, strengthening executive and field alignment, and delivering measurable pipeline and revenue impact. The ideal candidate will bring strong experience in enterprise technology partner marketing, hyperscaler ecosystems, integrated campaign execution, executive stakeholder management, and global program leadership.</span></p>…[TRUNCATED]"
+  },
+  "workLocations": [
+    "Hyderabad, India"
+  ],
+  "department": {
+    "name": "Marketing",
+    "base_department": "Marketing",
+    "department_tree": [
+      "Marketing"
+    ]
+  },
+  "employmentType": {
+    "label": "SALARIED_FT",
+    "id": "Salaried, full-time"
+  },
+  "createdOn": "2026-09-09T22:37:42.177000-07:00",
+  "activeJobApplication": {
+    "additionalQuestions": null,
+    "basicQuestions": [
+      {
+        "oid": "first_name",
+        "fieldType": "SHORT_ANSWER",
+        "title": "First name",
+        "required": true
+      },
+      {
+        "oid": "last_name",
+        "fieldType": "SHORT_ANSWER",
+        "title": "Last name",
+        "required": true
+      },
+      {
+        "oid": "email",
+        "fieldType": "SHORT_ANSWER",
+        "title": "Email",
+        "required": true
+      },
+      {
+        "oid": "pronouns",
+        "fieldType": "PRONOUN",
+        "title": "Pronouns",
+        "required": false
+      },
+      {
+        "oid": "current_company",
+        "fieldType": "SHORT_ANSWER",
+        "title": "Current company",
+        "required": false
+      },
+      {
+        "oid": "phone_number",
+        "fieldType": "PHONE_NUMBER",
+        "title": "Phone number",
+        "required": true
+      },
+      {
+        "oid": "location",
+        "fieldType": "SHORT_ANSWER",
+        "title": "Location (city only)",
+        "required": true
+      },
+      {
+        "oid": "resume",
+        "fieldType": "FILE",
+        "title": "Resume",
+        "required": true
+      },
+      {
+        "oid": "cover_letter",
+        "fieldType": "FILE",
+        "title": "Cover letter",
+        "required": false
+      }
+    ]
+  },
+  "eeocQuestionnaireEnabled": true,
+  "eeocQuestionnaireEnabledForJobPost": true,
+  "url": "https://ats.rippling.com/koreai-india-careers/jobs/70c5205e-8ea6-47a2-a346-0146f032cb6d",
+  "board": {
+    "boardType": "CUSTOM",
+    "slug": "koreai-india-careers",
+    "logo": null,
+    "banner": null,
+    "title": "Current Openings",
+    "subtitle": null,
+    "boardURL": "https://kore.ai/careers/",
+    "fontType": null,
+    "linkColor": null,
+    "buttonColor": null,
+    "buttonTextColor": null,
+    "legalNotice": null,
+    "noOpeningsMessage": null,
+    "groupJobsByLocation": false,
+    "showBoardLogoOnJobPost": false,
+    "showCompanyInfoUnderJobPost": false,
+    "companyName": "Kore.ai, Inc.",
+    "isTest": false
+  },
+  "payRangeDetails": [],
+  "hasAIEvaluationsEnabled": false,
+  "companyName": "Kore.ai, Inc.",
+  "unlistedFromSearch": false,
+  "jsonLd": null
+}

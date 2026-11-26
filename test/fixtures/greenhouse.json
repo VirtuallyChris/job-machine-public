@@ -1,0 +1,191 @@
+{
+  "jobs": [
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/harbingermotors/jobs/5194170007",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_optional",
+      "internal_job_id": 4659883007,
+      "location": {
+        "name": "Garden Grove, CA"
+      },
+      "metadata": [
+        {
+          "id": 23755190007,
+          "name": "Laptop Needed",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5194170007,
+      "updated_at": "2026-09-30T13:20:02-04:00",
+      "requisition_id": "798",
+      "title": "Dealer Marketing Manager",
+      "pay_input_ranges": [
+        {
+          "min_cents": 10000000,
+          "max_cents": 14000000,
+          "currency_type": "USD",
+          "title": "California Pay Range",
+          "blurb": "<div class=\"p-rich_text_section\"><strong>Key Benefits &amp; Perks:</strong></div>\n<ul class=\"p-rich_text_list p-rich_text_list__bullet p-rich_text_list--nested\" data-stringify-type=\"unordered-list\" data-list-tree=\"true\" data-indent=\"0\" data-border=\"0\">\n<li data-stringify-indent=\"0\" data-stringify-border=\"0\">Comprehensive Health, Dental &amp; Vision (HDV) – 100% employee covered</li>\n<li data-stringify-indent=\"0\" data-stringify-border=\"0\">Early-stage Stock Options</li>\n<li data-stringify-indent=\"0\" data-stringify-border=\"0\">Robust Retirement Savings (401k, HSA, FSA)</li>\n<li data-stringify-indent=\"0\" data-stringify-border=\"0\">Generous Paid Time Off (PTO) &amp; Parental Leave</li>\n<li data-stringify-indent=\"0\" data-stringify-border=\"0\">Annual Vacation Bonus</li>\n<li data-stringify-indent=\"0\" data-stringify-border=\"0\">Wellness &amp; Fertility Benefits</li>\n<li data-stringify-indent=\"0\" data-stringify-border=\"0\">Cell Phone Stipend</li>\n<li data-stringify-indent=\"0\" data-stringify-border=\"0\">Complimentary Meals &amp; Stocked Kitchens</li>\n</ul>"
+        }
+      ],
+      "company_name": "Harbinger Motors Inc.",
+      "first_published": "2026-07-22T19:43:24-04:00",
+      "language": "en",
+      "application_deadline": null,
+      "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-family: arial, helvetica, sans-serif; font-size: 12pt;&quot;&gt;&lt;strong&gt;About Harbinger&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-family: arial, helvetica, sans-serif; font-size: 12pt;&quot;&gt;Harbinger is an American commercial electric vehicle (EV) company on a mission to transform an industry starving for innovation. Harbinger’s best-in-class team of EV, battery, and drivetrain experts have pooled their deep experience to bring a first-of-its-kind EV platform to support the growing demand for medium-duty EVs and Hybrids. Harbinger: Familiar Form, Revolutionary Foundation.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;The role&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Harbinger goes to market through a growing network of commercial vehicle dealers. As Dealer Marketing Manager, you&#39;ll turn Harbinger&#39;s national strategy into strong local-market execution — the primary marketing partner for our dealer network, helping dealers build practical plans, launch campaigns, generate qualified demand, and deliver a consistent customer experience.&lt;/p&gt;\n&lt;p&gt;Reporting to the Senior Marketing Manager and working closely with Sales, you&#39;ll build Harbinger&#39;s dealer marketing program from the playbook up: enablement toolkits, co-op/MDF programs, localized campaigns, and clean lead flow. You&#39;ll turn complex incentive programs (HVIP, Sourcewell, FE…[TRUNCATED]",
+      "departments": [
+        {
+          "id": 4066316007,
+          "name": "Marketing",
+          "child_ids": [],
+          "parent_id": null
+        }
+      ],
+      "offices": [
+        {
+          "id": 4019223007,
+          "name": "Garden Grove",
+          "location": "Garden Grove, California, United States",
+          "child_ids": [],
+          "parent_id": null
+        }
+      ],
+      "ai_disclaimer": null,
+      "include_ai_disclaimer": null,
+      "ai_opt_out_request_url": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/harbingermotors/jobs/5246809007",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_optional",
+      "internal_job_id": 4684864007,
+      "location": {
+        "name": "Garden Grove, CA"
+      },
+      "metadata": [
+        {
+          "id": 23755190007,
+          "name": "Laptop Needed",
+          "value": "Regular",
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5246809007,
+      "updated_at": "2026-09-30T13:20:02-04:00",
+      "requisition_id": "887",
+      "title": "Intern, Marketing",
+      "pay_input_ranges": [],
+      "company_name": "Harbinger Motors Inc.",
+      "first_published": "2026-09-22T23:59:47-04:00",
+      "language": "en",
+      "application_deadline": null,
+      "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-family: arial, helvetica, sans-serif; font-size: 12pt;&quot;&gt;&lt;strong&gt;About Harbinger&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-family: arial, helvetica, sans-serif; font-size: 12pt;&quot;&gt;Harbinger is an American commercial electric vehicle (EV) company on a mission to transform an industry starving for innovation. Harbinger’s best-in-class team of EV, battery, and drivetrain experts have pooled their deep experience to bring a first-of-its-kind EV platform to support the growing demand for medium-duty EVs and Hybrids. Harbinger: Familiar Form, Revolutionary Foundation.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;h3&gt;&lt;strong&gt;Job Overview:&lt;/strong&gt;&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li style=&quot;font-family: helvetica, arial, sans-serif; font-size: 10pt;&quot;&gt;&lt;span style=&quot;font-family: helvetica, arial, sans-serif; font-size: 10pt;&quot;&gt;&lt;strong&gt;Location&lt;/strong&gt;: Immerse yourself in our innovative culture! This role requires a commitment of 4 days in-office per week at our facility in Garden Grove, CA as well as&lt;strong&gt; full-time hours (40 hours a week)&lt;/strong&gt;.&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-family: helvetica, arial, sans-serif; font-size: 10pt;&quot;&gt;&lt;strong&gt;Duration:&lt;/strong&gt; 8 weeks for quarter or 15 weeks for semester (January 11 to April 30 OR January 11 to March 12)&lt;/li&gt;\n&l…[TRUNCATED]",
+      "departments": [
+        {
+          "id": 4022064007,
+          "name": "Internships",
+          "child_ids": [],
+          "parent_id": null
+        }
+      ],
+      "offices": [
+        {
+          "id": 4019223007,
+          "name": "Garden Grove",
+          "location": "Garden Grove, California, United States",
+          "child_ids": [],
+          "parent_id": null
+        }
+      ],
+      "ai_disclaimer": null,
+      "include_ai_disclaimer": null,
+      "ai_opt_out_request_url": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/harbingermotors/jobs/5224726007",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "education": "education_optional",
+      "internal_job_id": 4674636007,
+      "location": {
+        "name": "Garden Grove, CA"
+      },
+      "metadata": [
+        {
+          "id": 23755190007,
+          "name": "Laptop Needed",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 5224726007,
+      "updated_at": "2026-09-30T13:20:02-04:00",
+      "requisition_id": "850",
+      "title": "2nd Shift Production Manager ",
+      "pay_input_ranges": [
+        {
+          "min_cents": 14000000,
+          "max_cents": 16000000,
+          "currency_type": "USD",
+          "title": "California Pay Range",
+          "blurb": "<div class=\"p-rich_text_section\"><strong>Key Benefits &amp; Perks:</strong></div>\n<ul class=\"p-rich_text_list p-rich_text_list__bullet p-rich_text_list--nested\" data-stringify-type=\"unordered-list\" data-list-tree=\"true\" data-indent=\"0\" data-border=\"0\">\n<li data-stringify-indent=\"0\" data-stringify-border=\"0\">Comprehensive Health, Dental &amp; Vision (HDV) – 100% employee covered</li>\n<li data-stringify-indent=\"0\" data-stringify-border=\"0\">Early-stage Stock Options</li>\n<li data-stringify-indent=\"0\" data-stringify-border=\"0\">Robust Retirement Savings (401k, HSA, FSA)</li>\n<li data-stringify-indent=\"0\" data-stringify-border=\"0\">Generous Paid Time Off (PTO) &amp; Parental Leave</li>\n<li data-stringify-indent=\"0\" data-stringify-border=\"0\">Annual Vacation Bonus</li>\n<li data-stringify-indent=\"0\" data-stringify-border=\"0\">Wellness &amp; Fertility Benefits</li>\n<li data-stringify-indent=\"0\" data-stringify-border=\"0\">Cell Phone Stipend</li>\n<li data-stringify-indent=\"0\" data-stringify-border=\"0\">Complimentary Meals &amp; Stocked Kitchens</li>\n</ul>"
+        }
+      ],
+      "company_name": "Harbinger Motors Inc.",
+      "first_published": "2026-08-27T18:59:15-04:00",
+      "language": "en",
+      "application_deadline": null,
+      "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-family: arial, helvetica, sans-serif; font-size: 12pt;&quot;&gt;&lt;strong&gt;About Harbinger&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-family: arial, helvetica, sans-serif; font-size: 12pt;&quot;&gt;Harbinger is an American commercial electric vehicle (EV) company on a mission to transform an industry starving for innovation. Harbinger’s best-in-class team of EV, battery, and drivetrain experts have pooled their deep experience to bring a first-of-its-kind EV platform to support the growing demand for medium-duty EVs and Hybrids. Harbinger: Familiar Form, Revolutionary Foundation.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;&lt;strong&gt;Position Summary&lt;/strong&gt;&lt;/span&gt;&lt;/h2&gt;\n&lt;p&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;The Production Manager is responsible for leading 2nd shift manufacturing operations to ensure products are produced safely, efficiently, on time, within budget, and to quality standards. This role drives operational excellence through continuous improvement, KPI management, issue resolution, and cross-functional collaboration. The Production Manager will also lead the successful launch and ramp-up of new assembly lines while building a high-performing production team.&lt;/span&gt;&lt;/p&gt;\n&lt;h3&gt;&amp;nbsp;&lt;/h3&gt;\n&lt;h3&gt;&lt;span style=&quot;font-family: arial, helve…[TRUNCATED]",
+      "departments": [
+        {
+          "id": 4066309007,
+          "name": " Manufacturing",
+          "child_ids": [],
+          "parent_id": null
+        }
+      ],
+      "offices": [
+        {
+          "id": 4019223007,
+          "name": "Garden Grove",
+          "location": "Garden Grove, California, United States",
+          "child_ids": [],
+          "parent_id": null
+        }
+      ],
+      "ai_disclaimer": null,
+      "include_ai_disclaimer": null,
+      "ai_opt_out_request_url": null
+    }
+  ],
+  "meta": {
+    "total": 91
+  }
+}

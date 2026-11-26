@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#f7f6f3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0a0c" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Jobs">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no">
+<title>Jobs</title>
+<script src="/theme.js"></script>
+<link rel="stylesheet" href="/app.css">
+<link rel="icon" type="image/png" href="/icons/icon-192.png">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+</head>
+<body>
+<div class="shell">
+  <nav class="nav" aria-label="Sections">
+    <div class="brand"><span class="logo" aria-hidden="true"></span><span>Job Machine</span></div>
+    <button class="nav-btn" data-tab="jobs" type="button" aria-current="page">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><g class="line"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></g><g class="solid"><path fill-rule="evenodd" d="M9 2.5A3 3 0 0 0 6 5.5V7H5a3 3 0 0 0-3 3v2.5h20V10a3 3 0 0 0-3-3h-1V5.5a3 3 0 0 0-3-3H9ZM8.5 7V5.5A.5.5 0 0 1 9 5h6a.5.5 0 0 1 .5.5V7h-7Z"/><path d="M2 14.5V18a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-3.5h-7.5V15a1 1 0 0 1-1 1h-3a1 1 0 0 1-1-1v-.5H2Z"/></g></svg><span>Jobs</span></button>
+    <button class="nav-btn" data-tab="pipeline" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><g class="line"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="11" rx="1.5"/><rect x="17" y="4" width="4" height="7" rx="1.5"/></g><g class="solid"><rect x="2" y="3" width="6" height="18" rx="2"/><rect x="9" y="3" width="6" height="13" rx="2"/><rect x="16" y="3" width="6" height="8" rx="2"/></g></svg><span>Pipeline</span></button>
+    <button class="nav-btn" data-tab="profile" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><g class="line"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></g><g class="solid"><circle cx="12" cy="7.5" r="5"/><path d="M12 14c-5 0-9 3-9 6.5 0 .8.7 1.5 1.5 1.5h15c.8 0 1.5-.7 1.5-1.5 0-3.5-4-6.5-9-6.5Z"/></g></svg><span>Profile</span></button>
+    <button class="nav-btn" data-tab="settings" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><g class="line"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></g><g class="solid"><rect x="2" y="4.7" width="20" height="2.6" rx="1.3"/><circle cx="16" cy="6" r="3.5"/><rect x="2" y="10.7" width="20" height="2.6" rx="1.3"/><circle cx="8" cy="12" r="3.5"/><rect x="2" y="16.7" width="20" height="2.6" rx="1.3"/><circle cx="17" cy="18" r="3.5"/></g></svg><span>Settings</span></button>
+  </nav>
+
+  <main class="main">
+    <header class="topbar">
+      <h1 id="page-title">Jobs</h1>
+      <span class="scan-pill" id="scan-pill" role="status"><span class="dot"></span><span id="scan-text">Loading…</span></span>
+      <button type="button" class="btn small" id="btn-scan">Scan now</button>
+    </header>
+    <!-- On a phone this is what scrolls, under the header, so the header stays out of the bounce. -->
+    <div class="main-scroll">
+    <p class="banner" id="banner" hidden></p>
+
+    <!-- Jobs -->
+    <section class="tab" id="tab-jobs">
+      <div class="filters">
+        <div class="seg" id="f-status" role="group" aria-label="Status">
+          <button type="button" data-v="new" aria-pressed="true">New</button>
+          <button type="button" data-v="active">All open</button>
+          <button type="button" data-v="passed">Passed</button>
+        </div>
+        <div class="seg" id="f-region" role="group" aria-label="Area">
+          <button type="button" data-v="" aria-pressed="true">Everywhere</button>
+          <!-- One button per region in config/search.json, added by app.js. -->
+          <button type="button" data-v="remote">Remote</button>
+        </div>
+        <div class="seg" id="f-sort" role="group" aria-label="Sort by">
+          <span class="seg-label">Sort</span>
+          <button type="button" data-v="score" aria-pressed="true">Best fit</button>
+          <button type="button" data-v="posted">Newest</button>
+          <button type="button" data-v="pay">Highest pay</button>
+          <button type="button" data-v="location">Location</button>
+          <button type="button" data-v="company">Company</button>
+        </div>
+        <div class="filter-row">
+          <input type="search" id="f-q" placeholder="Search title, company, place" aria-label="Search">
+          <label class="score-filter">Score ≥ <output id="f-score-out">50</output>
+            <input type="range" id="f-score" min="0" max="90" step="5" value="50"></label>
+        </div>
+      </div>
+      <p class="muted count" id="jobs-count"></p>
+      <ul class="cards" id="jobs-list"></ul>
+      <p class="empty" id="jobs-empty" hidden>No jobs match these filters yet.</p>
+    </section>
+
+    <!-- Pipeline -->
+    <section class="tab" id="tab-pipeline" hidden>
+      <div class="board" id="board"></div>
+    </section>
+
+    <!-- Profile -->
+    <section class="tab" id="tab-profile" hidden>
+      <p class="muted">Your accomplishments bank: the only facts resumes and cover letters are built from. It lives in <code>profile/accomplishments.md</code> in the project folder.</p>
+      <article class="card prose" id="profile"></article>
+    </section>
+
+    <!-- Settings -->
+    <section class="tab" id="tab-settings" hidden>
+      <div class="card">
+        <h2>Daily scan</h2>
+        <label class="row"><input type="checkbox" id="s-scan-enabled"> Scan every day</label>
+        <label class="field"><span>At (your time)</span>
+          <select id="s-scan-hour"></select></label>
+        <p class="muted" id="s-next"></p>
+        <div class="btn-row">
+          <button type="button" class="btn" id="btn-rescore">Rescore jobs</button>
+        </div>
+      </div>
+      <div class="card">
+        <h2>Phone alerts</h2>
+        <p class="muted">A notification when a strong new job is posted (checked every hour), and when Claude applies for you. Tap one to open the job.</p>
+        <p class="muted" id="push-status" role="status"></p>
+        <div class="btn-row">
+          <button type="button" class="btn primary" id="btn-push">Turn on alerts</button>
+          <button type="button" class="btn" id="btn-push-test" hidden>Send a test</button>
+        </div>
+      </div>
+      <div class="card">
+        <h2>What to show</h2>
+        <label class="field"><span>Hide jobs whose listed pay tops out below</span>
+          <input type="number" id="s-floor" min="0" step="5000" inputmode="numeric"></label>
+        <label class="row"><input type="checkbox" id="s-remote"> Include remote jobs in the US (ranked a little below local ones)</label>
+        <button type="button" class="btn primary" id="btn-save-prefs">Save</button>
+        <p class="muted" id="prefs-msg" role="status"></p>
+      </div>
+      <div class="card">
+        <h2>Add a job you found</h2>
+        <p class="muted">From LinkedIn, a friend, anywhere. It goes straight to Make docs.</p>
+        <form id="add-form">
+          <label class="field"><span>Company</span><input id="a-company" required maxlength="120"></label>
+          <label class="field"><span>Title</span><input id="a-title" required maxlength="160"></label>
+          <label class="field"><span>Link to the posting</span><input id="a-url" type="url" placeholder="https://"></label>
+          <label class="field"><span>Location</span><input id="a-location" maxlength="120"></label>
+          <label class="field"><span>Area</span><select id="a-region"><option value="remote">Remote</option><option value="">Other</option></select></label>
+          <label class="field"><span>Paste the job description (helps tailoring)</span><textarea id="a-desc" rows="4"></textarea></label>
+          <button type="submit" class="btn primary">Add job</button>
+        </form>
+        <p class="muted" id="add-msg" role="status"></p>
+      </div>
+      <div class="card">
+        <h2>Adzuna (optional)</h2>
+        <p class="muted">Adds thousands of local listings from job boards the company feeds don't cover. Free key: sign up at <a href="https://developer.adzuna.com/" target="_blank" rel="noopener">developer.adzuna.com</a>, then paste the app ID and key here.</p>
+        <p class="muted" id="adz-status"></p>
+        <label class="field"><span>App ID</span><input id="adz-id" autocomplete="off"></label>
+        <label class="field"><span>App key</span><input id="adz-key" type="password" autocomplete="off" placeholder="unchanged"></label>
+        <div class="btn-row">
+          <button type="button" class="btn primary" id="btn-adz-save">Save keys</button>
+          <button type="button" class="btn" id="btn-adz-clear">Remove keys</button>
+        </div>
+      </div>
+      <div class="card">
+        <h2>Password</h2>
+        <p class="muted" id="pw-status"></p>
+        <label class="field"><span>Username (fixed)</span><input type="text" id="pw-user" value="root" autocomplete="username" autocapitalize="none" readonly></label>
+        <label class="field" id="pw-current-wrap"><span>Current password</span><input type="password" id="pw-current" autocomplete="current-password"></label>
+        <label class="field"><span>New password (10+ characters)</span><input type="password" id="pw-new" autocomplete="new-password"></label>
+        <button type="button" class="btn primary" id="btn-pw">Save password</button>
+        <p class="muted" id="pw-msg" role="status"></p>
+      </div>
+      <div class="card">
+        <h2>Scan history</h2>
+        <ul class="runs" id="runs"></ul>
+      </div>
+      <div class="card">
+        <h2>App</h2>
+        <p class="muted" id="app-version"></p>
+        <div class="btn-row">
+          <button type="button" class="btn" id="btn-theme">Theme: Auto</button>
+          <button type="button" class="btn" id="btn-log">Show log</button>
+        </div>
+        <pre class="log" id="log" hidden></pre>
+      </div>
+    </section>
+    </div>
+  </main>
+</div>
+
+<!-- Job detail -->
+<div class="sheet-backdrop" id="sheet-backdrop" hidden></div>
+<aside class="sheet" id="sheet" aria-modal="true" role="dialog" aria-labelledby="d-title" hidden>
+  <div class="sheet-head">
+    <button type="button" class="icon-btn" id="sheet-close" aria-label="Close">✕</button>
+  </div>
+  <div class="sheet-body">
+    <div class="d-top">
+      <span class="score big" id="d-score"></span>
+      <div>
+        <h2 id="d-title"></h2>
+        <p class="d-company" id="d-company"></p>
+        <p class="muted" id="d-meta"></p>
+      </div>
+    </div>
+    <div class="btn-row">
+      <a class="btn primary" id="d-open" target="_blank" rel="noopener noreferrer">Open posting ↗</a>
+      <button type="button" class="btn" id="d-like">👍 Make docs</button>
+      <button type="button" class="btn" id="d-dislike">👎 Not for me</button>
+    </div>
+    <p class="muted find-it" id="d-find-row" hidden>Found on a job search site. Link not loading? <a id="d-find" target="_blank" rel="noopener noreferrer">Search for it on the company's site ↗</a></p>
+    <div class="reasons" id="d-reasons" hidden>
+      <p class="muted">Why not? (teaches the scoring; "Company" hides every job from this company)</p>
+      <div class="chips" id="d-reason-chips"></div>
+    </div>
+    <div class="field stage">
+      <span>Stage<b id="d-stage-off" hidden></b></span>
+      <div class="steps" id="d-steps" role="group" aria-label="Move this job to a stage"></div>
+      <div class="step-moves" id="d-moves"></div>
+    </div>
+    <div class="docs" id="d-docs"></div>
+    <label class="field"><span>Notes</span><textarea id="d-notes" rows="3" placeholder="Recruiter name, referral, follow-up date…"></textarea></label>
+    <details class="why" id="d-why">
+      <summary>Why this score</summary>
+      <ul id="d-breakdown"></ul>
+    </details>
+    <details class="desc">
+      <summary>Job description</summary>
+      <div class="desc-text" id="d-desc"></div>
+    </details>
+  </div>
+</aside>
+
+<!-- Review viewer: read a document, select text, leave change requests for Claude -->
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-labelledby="v-title" hidden>
+  <header class="viewer-head">
+    <div class="viewer-titles">
+      <h2 id="v-title">Review</h2>
+      <p class="muted" id="v-sub"></p>
+    </div>
+    <div class="seg" id="v-docs" role="group" aria-label="Document"></div>
+    <div class="zoom" role="group" aria-label="Zoom">
+      <button type="button" class="icon-btn" data-z="-1" aria-label="Zoom out">−</button>
+      <button type="button" class="icon-btn" data-z="1" aria-label="Zoom in">+</button>
+    </div>
+    <a class="btn small" id="v-pdf" target="_blank" rel="noopener">PDF ↗</a>
+    <button type="button" class="icon-btn" id="v-close" aria-label="Close">✕</button>
+  </header>
+  <div class="viewer-body">
+    <div class="viewer-doc">
+      <iframe id="v-frame" title="Document"></iframe>
+      <p class="viewer-empty" id="v-empty" hidden></p>
+    </div>
+    <aside class="viewer-notes">
+      <p class="hint" id="v-hint">Select any text in the document to leave a note. When you're done, ask Claude to “check my notes”. This page updates on its own when the new version is ready.</p>
+      <ul class="notes" id="v-notes"></ul>
+    </aside>
+  </div>
+  <form class="note-bar" id="v-bar" hidden>
+    <p class="note-quote" id="v-quote"></p>
+    <textarea id="v-comment" rows="2" placeholder="What should change here?" required maxlength="4000"></textarea>
+    <div class="btn-row">
+      <button type="submit" class="btn primary">Add note</button>
+      <button type="button" class="btn" id="v-cancel">Cancel</button>
+    </div>
+  </form>
+</div>
+
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<script src="/app.js"></script>
+</body>
+</html>

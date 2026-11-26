@@ -1,0 +1,68 @@
+{
+  "items": [
+    {
+      "id": "70c5205e-8ea6-47a2-a346-0146f032cb6d",
+      "name": "Associate Director - Global Partner Marketing – Hyperscaler ",
+      "url": "https://ats.rippling.com/koreai-india-careers/jobs/70c5205e-8ea6-47a2-a346-0146f032cb6d",
+      "department": {
+        "name": "Marketing"
+      },
+      "locations": [
+        {
+          "name": "Hyderabad, India",
+          "country": "India",
+          "countryCode": "IN",
+          "state": "Telangana",
+          "stateCode": "TG",
+          "city": "Hyderabad",
+          "workplaceType": "ON_SITE"
+        }
+      ],
+      "language": "en-US"
+    },
+    {
+      "id": "1433f462-1b2e-47a2-ad66-5f474b168705",
+      "name": "Partner Sales Manager",
+      "url": "https://ats.rippling.com/koreai-india-careers/jobs/1433f462-1b2e-47a2-ad66-5f474b168705",
+      "department": {
+        "name": "Sales"
+      },
+      "locations": [
+        {
+          "name": "San Mateo, CA",
+          "country": "United States",
+          "countryCode": "US",
+          "state": "California",
+          "stateCode": "CA",
+          "city": "San Mateo",
+          "workplaceType": "ON_SITE"
+        }
+      ],
+      "language": "en-US"
+    },
+    {
+      "id": "1433f462-1b2e-47a2-ad66-5f474b168705",
+      "name": "Partner Sales Manager",
+      "url": "https://ats.rippling.com/koreai-india-careers/jobs/1433f462-1b2e-47a2-ad66-5f474b168705",
+      "department": {
+        "name": "Sales"
+      },
+      "locations": [
+        {
+          "name": "Seattle, WA",
+          "country": "United States",
+          "countryCode": "US",
+          "state": "Washington",
+          "stateCode": "WA",
+          "city": "Seattle",
+          "workplaceType": "REMOTE"
+        }
+      ],
+      "language": "en-US"
+    }
+  ],
+  "page": 0,
+  "pageSize": 20,
+  "totalItems": 10,
+  "totalPages": 1
+}
